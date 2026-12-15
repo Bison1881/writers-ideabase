@@ -8,9 +8,11 @@ It is the data behind the Randomizer in [The Forge](https://github.com/Bison1881
 
 | Folder | What | Source | Licence |
 |---|---|---|---|
-| `data/names/` | First names (men, women, neutral) and family names for 218 countries, in 50-year spans from 1400 to today | Wikidata | CC0 |
+| `data/names/names.json` | First names (men, women, neutral) and family names for 218 countries, in 50-year spans from 1400 to today | Wikidata | CC0 |
+| `data/names/feminine-family.json` | How family names change for women in 14 countries (Ivanov, Ivanova) | Written for the Ideabase | CC BY 4.0 |
+| `data/characters/characters.json` | Jobs tagged by era and age, traits, flaws, wants, fears, old wounds, quirks, looks and voices | Written for the Ideabase | CC BY 4.0 |
 
-Coming: places (real and fictional), character traits and jobs by era, and story ideas.
+Coming: places (real and fictional) and story ideas.
 
 ## Names
 
@@ -29,8 +31,12 @@ Things to know:
 - Some countries and early eras have few or no names. Borrow from a nearby era or a neighbouring country.
 - Borders are today's. A birthplace in 1800s British India counts as India and brings English names with it.
 - Names are in their usual English spelling (romanized).
-- Family names are as recorded. Some languages change them for women (Ivanov, Ivanova), and the lists do not do that for you.
+- Family names are as recorded, in the form for a man. `feminine-family.json` has the rules to change them for women where a language does.
+
+## Characters
+
+`data/characters/characters.json` holds lists to build a character from. Each job has `from` and `to` years (open when missing) and the `ages` it fits, so a character born in 1820 is never a software developer and a ten-year-old is never a judge. Some wants carry the `roles` they suit (antagonist, mentor, love interest, ally); the rest suit anyone.
 
 ## Licence
 
-The names come from Wikidata, which is public domain (CC0), and so is this copy of them. Each folder's source and licence are listed above.
+The names come from Wikidata, which is public domain (CC0), and so is this copy of them. Everything written for the Ideabase is CC BY 4.0: use it freely, also commercially, and credit "Writer's Ideabase". See LICENSE.md.

@@ -1,0 +1,1303 @@
+{
+ "meta": {
+  "licence": "CC BY 4.0",
+  "credit": "Writer's Ideabase (https://github.com/Bison1881/writers-ideabase)",
+  "about": "Lists for building characters. Occupations carry from and to years (open when missing) and the ages that fit. Wants can carry roles they suit; the rest suit anyone."
+ },
+ "occupations": [
+  {
+   "text": "farmer",
+   "ages": [
+    16,
+    80
+   ]
+  },
+  {
+   "text": "helps on the family farm",
+   "ages": [
+    8,
+    17
+   ]
+  },
+  {
+   "text": "fisherman",
+   "ages": [
+    14,
+    75
+   ]
+  },
+  {
+   "text": "carpenter",
+   "ages": [
+    16,
+    75
+   ]
+  },
+  {
+   "text": "blacksmith",
+   "to": 1950,
+   "ages": [
+    16,
+    70
+   ]
+  },
+  {
+   "text": "baker",
+   "ages": [
+    16,
+    75
+   ]
+  },
+  {
+   "text": "butcher",
+   "ages": [
+    16,
+    75
+   ]
+  },
+  {
+   "text": "tailor",
+   "ages": [
+    16,
+    80
+   ]
+  },
+  {
+   "text": "seamstress",
+   "ages": [
+    14,
+    80
+   ]
+  },
+  {
+   "text": "innkeeper",
+   "ages": [
+    25,
+    80
+   ]
+  },
+  {
+   "text": "cook",
+   "ages": [
+    14,
+    75
+   ]
+  },
+  {
+   "text": "midwife",
+   "ages": [
+    25,
+    80
+   ]
+  },
+  {
+   "text": "priest or minister",
+   "ages": [
+    25,
+    85
+   ]
+  },
+  {
+   "text": "soldier",
+   "ages": [
+    17,
+    45
+   ]
+  },
+  {
+   "text": "sailor",
+   "ages": [
+    14,
+    55
+   ]
+  },
+  {
+   "text": "merchant",
+   "ages": [
+    20,
+    80
+   ]
+  },
+  {
+   "text": "shopkeeper",
+   "ages": [
+    18,
+    80
+   ]
+  },
+  {
+   "text": "servant in a large house",
+   "to": 1950,
+   "ages": [
+    12,
+    70
+   ]
+  },
+  {
+   "text": "teacher",
+   "ages": [
+    20,
+    70
+   ]
+  },
+  {
+   "text": "doctor",
+   "ages": [
+    26,
+    80
+   ]
+  },
+  {
+   "text": "lawyer",
+   "ages": [
+    24,
+    80
+   ]
+  },
+  {
+   "text": "mason",
+   "ages": [
+    16,
+    65
+   ]
+  },
+  {
+   "text": "potter",
+   "ages": [
+    16,
+    80
+   ]
+  },
+  {
+   "text": "weaver",
+   "ages": [
+    12,
+    80
+   ]
+  },
+  {
+   "text": "shepherd",
+   "ages": [
+    10,
+    80
+   ]
+  },
+  {
+   "text": "hunter and trapper",
+   "ages": [
+    14,
+    70
+   ]
+  },
+  {
+   "text": "thief",
+   "ages": [
+    10,
+    70
+   ]
+  },
+  {
+   "text": "street seller",
+   "ages": [
+    8,
+    80
+   ]
+  },
+  {
+   "text": "musician",
+   "ages": [
+    14,
+    85
+   ]
+  },
+  {
+   "text": "painter",
+   "ages": [
+    16,
+    90
+   ]
+  },
+  {
+   "text": "writer",
+   "ages": [
+    18,
+    90
+   ]
+  },
+  {
+   "text": "scholar",
+   "ages": [
+    20,
+    90
+   ]
+  },
+  {
+   "text": "apprentice to a craftsman",
+   "to": 1950,
+   "ages": [
+    12,
+    20
+   ]
+  },
+  {
+   "text": "housekeeper",
+   "ages": [
+    20,
+    80
+   ]
+  },
+  {
+   "text": "nurse",
+   "ages": [
+    18,
+    70
+   ]
+  },
+  {
+   "text": "judge",
+   "ages": [
+    40,
+    85
+   ]
+  },
+  {
+   "text": "money lender",
+   "ages": [
+    25,
+    85
+   ]
+  },
+  {
+   "text": "gravedigger",
+   "ages": [
+    16,
+    75
+   ]
+  },
+  {
+   "text": "cooper (barrel maker)",
+   "to": 1930,
+   "ages": [
+    16,
+    70
+   ]
+  },
+  {
+   "text": "miller",
+   "to": 1930,
+   "ages": [
+    18,
+    75
+   ]
+  },
+  {
+   "text": "stable hand",
+   "to": 1940,
+   "ages": [
+    10,
+    60
+   ]
+  },
+  {
+   "text": "wet nurse",
+   "to": 1920,
+   "ages": [
+    18,
+    40
+   ]
+  },
+  {
+   "text": "town crier",
+   "to": 1900,
+   "ages": [
+    25,
+    75
+   ]
+  },
+  {
+   "text": "scribe",
+   "to": 1850,
+   "ages": [
+    16,
+    80
+   ]
+  },
+  {
+   "text": "alchemist",
+   "to": 1750,
+   "ages": [
+    25,
+    85
+   ]
+  },
+  {
+   "text": "knight",
+   "to": 1600,
+   "ages": [
+    18,
+    60
+   ]
+  },
+  {
+   "text": "herbalist",
+   "ages": [
+    20,
+    90
+   ]
+  },
+  {
+   "text": "candle maker",
+   "to": 1920,
+   "ages": [
+    14,
+    75
+   ]
+  },
+  {
+   "text": "ferryman",
+   "to": 1950,
+   "ages": [
+    16,
+    75
+   ]
+  },
+  {
+   "text": "monk or nun",
+   "ages": [
+    16,
+    95
+   ]
+  },
+  {
+   "text": "mercenary",
+   "ages": [
+    18,
+    50
+   ]
+  },
+  {
+   "text": "pirate",
+   "from": 1500,
+   "to": 1850,
+   "ages": [
+    14,
+    55
+   ]
+  },
+  {
+   "text": "whaler",
+   "from": 1700,
+   "to": 1950,
+   "ages": [
+    16,
+    50
+   ]
+  },
+  {
+   "text": "coachman",
+   "from": 1600,
+   "to": 1920,
+   "ages": [
+    16,
+    70
+   ]
+  },
+  {
+   "text": "lamplighter",
+   "from": 1800,
+   "to": 1930,
+   "ages": [
+    12,
+    70
+   ]
+  },
+  {
+   "text": "chimney sweep",
+   "from": 1700,
+   "to": 1920,
+   "ages": [
+    8,
+    60
+   ]
+  },
+  {
+   "text": "telegraph operator",
+   "from": 1850,
+   "to": 1960,
+   "ages": [
+    16,
+    70
+   ]
+  },
+  {
+   "text": "railway worker",
+   "from": 1840,
+   "ages": [
+    16,
+    65
+   ]
+  },
+  {
+   "text": "factory worker",
+   "from": 1780,
+   "ages": [
+    14,
+    65
+   ]
+  },
+  {
+   "text": "mill worker",
+   "from": 1780,
+   "to": 1960,
+   "ages": [
+    10,
+    65
+   ]
+  },
+  {
+   "text": "coal miner",
+   "from": 1750,
+   "ages": [
+    12,
+    60
+   ]
+  },
+  {
+   "text": "dock worker",
+   "from": 1750,
+   "ages": [
+    16,
+    65
+   ]
+  },
+  {
+   "text": "police constable",
+   "from": 1830,
+   "ages": [
+    20,
+    60
+   ]
+  },
+  {
+   "text": "detective",
+   "from": 1850,
+   "ages": [
+    25,
+    65
+   ]
+  },
+  {
+   "text": "photographer",
+   "from": 1850,
+   "ages": [
+    18,
+    85
+   ]
+  },
+  {
+   "text": "journalist",
+   "from": 1700,
+   "ages": [
+    20,
+    80
+   ]
+  },
+  {
+   "text": "printer",
+   "from": 1500,
+   "ages": [
+    14,
+    75
+   ]
+  },
+  {
+   "text": "bank clerk",
+   "from": 1750,
+   "ages": [
+    17,
+    65
+   ]
+  },
+  {
+   "text": "typist",
+   "from": 1880,
+   "to": 1990,
+   "ages": [
+    17,
+    60
+   ]
+  },
+  {
+   "text": "switchboard operator",
+   "from": 1880,
+   "to": 1980,
+   "ages": [
+    17,
+    60
+   ]
+  },
+  {
+   "text": "shop assistant",
+   "from": 1850,
+   "ages": [
+    15,
+    70
+   ]
+  },
+  {
+   "text": "cowboy",
+   "from": 1860,
+   "ages": [
+    15,
+    60
+   ]
+  },
+  {
+   "text": "prospector",
+   "from": 1840,
+   "to": 1930,
+   "ages": [
+    16,
+    70
+   ]
+  },
+  {
+   "text": "pilot",
+   "from": 1915,
+   "ages": [
+    20,
+    60
+   ]
+  },
+  {
+   "text": "mechanic",
+   "from": 1900,
+   "ages": [
+    16,
+    70
+   ]
+  },
+  {
+   "text": "engineer",
+   "from": 1800,
+   "ages": [
+    22,
+    70
+   ]
+  },
+  {
+   "text": "electrician",
+   "from": 1890,
+   "ages": [
+    17,
+    70
+   ]
+  },
+  {
+   "text": "radio operator",
+   "from": 1910,
+   "to": 1990,
+   "ages": [
+    18,
+    65
+   ]
+  },
+  {
+   "text": "taxi driver",
+   "from": 1910,
+   "ages": [
+    20,
+    75
+   ]
+  },
+  {
+   "text": "truck driver",
+   "from": 1920,
+   "ages": [
+    20,
+    72
+   ]
+  },
+  {
+   "text": "film actor",
+   "from": 1910,
+   "ages": [
+    16,
+    85
+   ]
+  },
+  {
+   "text": "social worker",
+   "from": 1920,
+   "ages": [
+    22,
+    70
+   ]
+  },
+  {
+   "text": "air hostess",
+   "from": 1930,
+   "to": 1990,
+   "ages": [
+    19,
+    35
+   ]
+  },
+  {
+   "text": "flight attendant",
+   "from": 1970,
+   "ages": [
+    19,
+    60
+   ]
+  },
+  {
+   "text": "computer programmer",
+   "from": 1950,
+   "ages": [
+    18,
+    70
+   ]
+  },
+  {
+   "text": "software developer",
+   "from": 1980,
+   "ages": [
+    18,
+    70
+   ]
+  },
+  {
+   "text": "paramedic",
+   "from": 1970,
+   "ages": [
+    20,
+    62
+   ]
+  },
+  {
+   "text": "firefighter",
+   "from": 1850,
+   "ages": [
+    18,
+    60
+   ]
+  },
+  {
+   "text": "military officer",
+   "ages": [
+    20,
+    60
+   ]
+  },
+  {
+   "text": "intelligence officer",
+   "from": 1900,
+   "ages": [
+    24,
+    65
+   ]
+  },
+  {
+   "text": "private investigator",
+   "from": 1880,
+   "ages": [
+    25,
+    75
+   ]
+  },
+  {
+   "text": "psychologist",
+   "from": 1900,
+   "ages": [
+    26,
+    80
+   ]
+  },
+  {
+   "text": "accountant",
+   "from": 1850,
+   "ages": [
+    22,
+    75
+   ]
+  },
+  {
+   "text": "real estate agent",
+   "from": 1900,
+   "ages": [
+    22,
+    80
+   ]
+  },
+  {
+   "text": "chef",
+   "from": 1900,
+   "ages": [
+    20,
+    75
+   ]
+  },
+  {
+   "text": "bartender",
+   "from": 1850,
+   "ages": [
+    21,
+    75
+   ]
+  },
+  {
+   "text": "waiter or waitress",
+   "from": 1850,
+   "ages": [
+    16,
+    75
+   ]
+  },
+  {
+   "text": "hairdresser",
+   "from": 1850,
+   "ages": [
+    16,
+    75
+   ]
+  },
+  {
+   "text": "tattoo artist",
+   "from": 1900,
+   "ages": [
+    18,
+    75
+   ]
+  },
+  {
+   "text": "security guard",
+   "from": 1900,
+   "ages": [
+    18,
+    72
+   ]
+  },
+  {
+   "text": "lorry or bus driver",
+   "from": 1920,
+   "ages": [
+    21,
+    68
+   ]
+  },
+  {
+   "text": "call centre worker",
+   "from": 1980,
+   "ages": [
+    17,
+    65
+   ]
+  },
+  {
+   "text": "delivery driver",
+   "from": 1950,
+   "ages": [
+    18,
+    70
+   ]
+  },
+  {
+   "text": "data analyst",
+   "from": 1990,
+   "ages": [
+    21,
+    65
+   ]
+  },
+  {
+   "text": "game developer",
+   "from": 1980,
+   "ages": [
+    18,
+    65
+   ]
+  },
+  {
+   "text": "influencer",
+   "from": 2005,
+   "ages": [
+    15,
+    45
+   ]
+  },
+  {
+   "text": "app developer",
+   "from": 2008,
+   "ages": [
+    16,
+    65
+   ]
+  },
+  {
+   "text": "cybersecurity analyst",
+   "from": 1995,
+   "ages": [
+    21,
+    65
+   ]
+  },
+  {
+   "text": "drone pilot",
+   "from": 2010,
+   "ages": [
+    18,
+    65
+   ]
+  },
+  {
+   "text": "pharmacist",
+   "from": 1850,
+   "ages": [
+    23,
+    75
+   ]
+  },
+  {
+   "text": "veterinarian",
+   "from": 1850,
+   "ages": [
+    24,
+    75
+   ]
+  },
+  {
+   "text": "dentist",
+   "from": 1850,
+   "ages": [
+    25,
+    75
+   ]
+  },
+  {
+   "text": "architect",
+   "from": 1800,
+   "ages": [
+    24,
+    85
+   ]
+  },
+  {
+   "text": "university student",
+   "ages": [
+    17,
+    26
+   ]
+  },
+  {
+   "text": "at school",
+   "from": 1870,
+   "ages": [
+    6,
+    17
+   ]
+  },
+  {
+   "text": "too young to work",
+   "ages": [
+    0,
+    7
+   ]
+  },
+  {
+   "text": "retired",
+   "from": 1900,
+   "ages": [
+    60,
+    100
+   ]
+  },
+  {
+   "text": "between jobs",
+   "from": 1900,
+   "ages": [
+    18,
+    70
+   ]
+  },
+  {
+   "text": "raises the children at home",
+   "ages": [
+    18,
+    60
+   ]
+  }
+ ],
+ "traits": [
+  "patient",
+  "loyal to a fault",
+  "quick-witted",
+  "stubborn",
+  "generous with time",
+  "calm under pressure",
+  "curious about everything",
+  "fiercely protective",
+  "dry sense of humour",
+  "practical",
+  "soft-spoken",
+  "charming",
+  "disciplined",
+  "hopeful",
+  "honest even when it costs",
+  "observant",
+  "resourceful",
+  "brave in small ways",
+  "warm with strangers",
+  "careful with money",
+  "good with animals",
+  "quietly religious",
+  "proud of their work",
+  "gentle",
+  "restless",
+  "ambitious",
+  "thoughtful",
+  "playful",
+  "methodical",
+  "forgiving",
+  "blunt",
+  "sentimental",
+  "independent",
+  "dependable",
+  "inventive",
+  "reserved",
+  "cheerful",
+  "shrewd",
+  "humble",
+  "determined",
+  "tender with children",
+  "a natural leader",
+  "a good listener",
+  "hard-working",
+  "polite to a fault",
+  "adventurous",
+  "steady",
+  "witty",
+  "idealistic",
+  "frugal"
+ ],
+ "flaws": [
+  "holds grudges",
+  "cannot admit being wrong",
+  "drinks too much",
+  "lies to avoid conflict",
+  "jealous",
+  "quick to anger",
+  "reckless",
+  "vain",
+  "cowardly when it matters",
+  "controlling",
+  "gossips",
+  "lazy about hard things",
+  "takes credit for others' work",
+  "self-pitying",
+  "impatient",
+  "greedy",
+  "suspicious of everyone",
+  "arrogant",
+  "keeps secrets from those close",
+  "gambles",
+  "runs from commitment",
+  "needs to be liked",
+  "judgemental",
+  "cruel when cornered",
+  "stubbornly proud",
+  "indecisive",
+  "easily led",
+  "bitter about the past",
+  "overworks to avoid feeling",
+  "careless with promises",
+  "cold to those who love them",
+  "vengeful",
+  "manipulative",
+  "self-destructive",
+  "hoards things",
+  "envious of a sibling",
+  "won't ask for help",
+  "talks over people",
+  "superstitious",
+  "prejudiced and knows it"
+ ],
+ "wants": [
+  {
+   "text": "to be forgiven by someone they wronged"
+  },
+  {
+   "text": "to prove a parent wrong"
+  },
+  {
+   "text": "a home of their own"
+  },
+  {
+   "text": "to get out of the town they grew up in"
+  },
+  {
+   "text": "to protect a younger sibling"
+  },
+  {
+   "text": "to be respected in their trade"
+  },
+  {
+   "text": "to find out the truth about their family"
+  },
+  {
+   "text": "money enough to stop worrying"
+  },
+  {
+   "text": "to win back someone they lost"
+  },
+  {
+   "text": "to leave something that lasts"
+  },
+  {
+   "text": "a quiet life, finally"
+  },
+  {
+   "text": "to be seen as brave"
+  },
+  {
+   "text": "to pay off a debt that is not only money"
+  },
+  {
+   "text": "justice for someone who was hurt"
+  },
+  {
+   "text": "to be free of an obligation"
+  },
+  {
+   "text": "to belong somewhere"
+  },
+  {
+   "text": "to finish what a friend started"
+  },
+  {
+   "text": "to keep a promise made to the dying"
+  },
+  {
+   "text": "to make a name for themselves"
+  },
+  {
+   "text": "to keep the family together"
+  },
+  {
+   "text": "revenge on the person who ruined them",
+   "roles": [
+    "antagonist",
+    "lead"
+   ]
+  },
+  {
+   "text": "control over the people around them",
+   "roles": [
+    "antagonist"
+   ]
+  },
+  {
+   "text": "to take what they believe was stolen from them",
+   "roles": [
+    "antagonist"
+   ]
+  },
+  {
+   "text": "to remake the world in their image",
+   "roles": [
+    "antagonist"
+   ]
+  },
+  {
+   "text": "to see a student surpass them",
+   "roles": [
+    "mentor"
+   ]
+  },
+  {
+   "text": "to atone through someone younger",
+   "roles": [
+    "mentor"
+   ]
+  },
+  {
+   "text": "to be chosen, for once",
+   "roles": [
+    "love interest",
+    "lead"
+   ]
+  },
+  {
+   "text": "someone who stays",
+   "roles": [
+    "love interest"
+   ]
+  },
+  {
+   "text": "to stand beside someone worth following",
+   "roles": [
+    "ally"
+   ]
+  },
+  {
+   "text": "to repay a life debt",
+   "roles": [
+    "ally"
+   ]
+  }
+ ],
+ "fears": [
+  "being forgotten",
+  "ending up like their father",
+  "ending up like their mother",
+  "deep water",
+  "being trapped in small spaces",
+  "losing their mind",
+  "being found out",
+  "poverty",
+  "being alone when they die",
+  "fire",
+  "being responsible for another death",
+  "the dark",
+  "failure in front of others",
+  "being abandoned",
+  "sickness",
+  "losing their faith",
+  "their own temper",
+  "being ordinary",
+  "heights",
+  "being controlled",
+  "doctors and hospitals",
+  "crowds",
+  "that they are a coward",
+  "growing old",
+  "dogs",
+  "that they are not loved",
+  "the law",
+  "their past catching up",
+  "being a burden",
+  "the sea"
+ ],
+ "wounds": [
+  "lost a parent before they were ten",
+  "was betrayed by their closest friend",
+  "grew up hungry",
+  "survived something others did not",
+  "was the family's disappointment",
+  "left home young and never went back",
+  "caused an accident that hurt someone",
+  "was raised by grandparents",
+  "lost a child",
+  "was cast out by their community",
+  "served in a war they do not talk about",
+  "was falsely accused",
+  "watched their family's business fail",
+  "was sent away to live with strangers",
+  "broke an engagement and the town never forgave them",
+  "was the only one who stayed to care for a sick parent",
+  "grew up in a house of secrets",
+  "was raised in a strict faith and left it",
+  "was saved by a stranger and never thanked them",
+  "lost everything in a fire",
+  "was once famous for something small",
+  "spent time in prison",
+  "came to this country with nothing",
+  "was the favourite child and knows the others resent it",
+  "was bullied for years",
+  "ran away and was brought back",
+  "inherited a debt",
+  "was abandoned at birth",
+  "nursed someone through a long illness",
+  "once did something unforgivable and got away with it"
+ ],
+ "quirks": [
+  "hums when nervous",
+  "always sits facing the door",
+  "collects small stones",
+  "cannot sleep without a light on",
+  "talks to animals like people",
+  "counts things under their breath",
+  "never finishes a meal",
+  "keeps lists of everything",
+  "whistles badly",
+  "fiddles with a ring",
+  "laughs at the wrong moments",
+  "quotes scripture",
+  "swears creatively",
+  "uses old-fashioned words",
+  "speaks very softly",
+  "repeats the last word you said",
+  "always early, never late",
+  "cleans when upset",
+  "writes letters they never send",
+  "cracks their knuckles",
+  "tells long stories with no point",
+  "remembers everyone's birthday",
+  "avoids saying their own name",
+  "eats standing up",
+  "knows the weather by the ache in a knee",
+  "calls everyone by a nickname",
+  "sleeps very little",
+  "keeps a lucky charm",
+  "cannot sit still",
+  "gives away what they are given"
+ ],
+ "builds": [
+  "tall and lean",
+  "short and stocky",
+  "broad-shouldered",
+  "slight",
+  "heavy-set",
+  "wiry",
+  "of middle height and easy to miss",
+  "long-limbed",
+  "soft and round",
+  "solid and strong"
+ ],
+ "hair": [
+  "hair cut close",
+  "long hair, usually tied back",
+  "a shaved head",
+  "thick curly hair",
+  "hair going grey early",
+  "thinning hair",
+  "wild hair that will not stay flat",
+  "neat, oiled hair",
+  "braided hair",
+  "short hair, always untidy"
+ ],
+ "marks": [
+  "a scar through one eyebrow",
+  "a nose broken more than once",
+  "a missing front tooth",
+  "a burn scar on one hand",
+  "freckles across the nose",
+  "a slight limp",
+  "very large hands",
+  "a deep voice that surprises people",
+  "a tattoo they regret",
+  "rough, calloused hands",
+  "a crooked smile",
+  "bad eyesight, squints a lot",
+  "a birthmark on the neck",
+  "a stoop from years of work",
+  "a gap between the front teeth",
+  "a quiet, steady gaze",
+  "dimples",
+  "a loud laugh",
+  "weathered skin",
+  "an old injury that aches in the cold"
+ ],
+ "voices": [
+  "speaks slowly and chooses words",
+  "talks fast when excited",
+  "rarely says more than they need to",
+  "tells jokes to break tension",
+  "asks a lot of questions",
+  "speaks with a strong accent from home",
+  "formal, even with friends",
+  "plain-spoken",
+  "talks with their hands",
+  "quiet until something matters"
+ ]
+}
