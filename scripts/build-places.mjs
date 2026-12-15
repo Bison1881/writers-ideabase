@@ -141,6 +141,40 @@ function pointOf(f) {
   return longest[Math.floor(longest.length / 2)];
 }
 
+/** Natural Earth names come in capitals or short forms ("BROOKS RANGE", "Blue Mts."): write them out. */
+const SMALL = new Set(['de', 'del', 'des', 'du', 'da', 'do', 'dos', 'das', 'la', 'le', 'les', 'of', 'the', 'and', 'y', 'e', 'el', 'al', 'as', 'an']);
+function titleWord(w, first) {
+  const lower = w.toLowerCase();
+  if (!first && SMALL.has(lower)) return lower;
+  return lower
+    .split('-')
+    .map((part) => part.replace(/^([dl][’'])?(\p{L})/u, (_, pre, c) => (pre ?? '') + c.toUpperCase()))
+    .join('-');
+}
+export function cleanName(raw, cc) {
+  let n = raw.replace(/\s+/g, ' ').trim();
+  if (/\p{Lu}{2}/u.test(n) && n === n.toUpperCase()) n = n.split(' ').map((w, i) => titleWord(w, i === 0)).join(' ');
+  const out = n
+    .replace(/\bMts\./g, 'Mountains')
+    .replace(/\bMt\./g, 'Mount')
+    .replace(/\bRa\./g, 'Range')
+    .replace(/\bPlat\./g, 'Plateau')
+    .replace(/\bArch\./g, 'Archipelago')
+    .replace(/\bCord\./g, 'Cordillera')
+    .replace(/\bIs\./g, 'Islands')
+    .replace(/^Pen\. de /, 'Península de ')
+    .replace(/\bPen\./g, 'Peninsula')
+    .replace(/^[îÎ]\. /, 'Île ')
+    .replace(/^I\. /, 'Isla ')
+    .replace(/^N\.I\. /, 'North Island ')
+    .replace(/ I\.$/, ' Island')
+    .replace(/^S\. /, cc === 'BR' ? 'Serra ' : 'Sierra ')
+    .replace(/^R\. des /, 'Rivière des ')
+    .replace(/^N\. /, 'North ')
+    .replace(/^W\. /, 'West ');
+  return out;
+}
+
 const KINDS = {
   mountain: 'mountain', 'range/mtn': 'mountain range', plateau: 'plateau', desert: 'desert', island: 'island', 'island group': 'islands',
   cape: 'cape', 'pen/cape': 'cape', peninsula: 'peninsula', plain: 'plain', delta: 'river delta', basin: 'basin', coast: 'coast', waterfall: 'waterfall',
@@ -171,14 +205,15 @@ async function wild(townsByCountry) {
     const geo = JSON.parse((await get(`${NE}${layer}.geojson`)).toString('utf8'));
     for (const f of geo.features) {
       const p = f.properties;
-      const name = (p.name_en || p.name || p.NAME || '').trim();
+      const rawName = (p.name_en || p.name || p.NAME || '').trim();
       const kind = KINDS[String(p.featurecla ?? p.FEATURECLA ?? '').toLowerCase()];
-      if (!name || !kind || !f.geometry) continue;
+      if (!rawName || !kind || !f.geometry) continue;
       const at = pointOf(f);
       if (!at) continue;
       const [lon, lat] = at;
       const cc = nearest(lat, lon);
       if (!cc) continue; // open ocean and the poles
+      const name = cleanName(rawName, cc);
       const key = `${name}|${kind}|${cc}`;
       if (seen.has(key)) continue;
       seen.add(key);
