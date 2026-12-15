@@ -2,7 +2,7 @@
  "meta": {
   "licence": "CC BY 4.0",
   "credit": "Writer's Ideabase (https://github.com/Bison1881/writers-ideabase)",
-  "about": "Lists for building fictional places. An item may carry from and to years (open when missing), needs (all must hold: a setting coast, inland, high or low; a climate tropical, warm, temperate or cold; a size village, town or city). Items without needs suit any town or village. Items that need wild are for open country (mountains, lakes, islands) and only they are used there."
+  "about": "Lists for building fictional places, and story details for real ones. An item may carry from and to years (open when missing), needs (all must hold: a setting coast, inland, high or low; a climate tropical, warm, temperate or cold; a size village, town or city). Items without needs suit any town or village. Items that need wild are for open country (mountains, lakes, islands) and only they are used there."
  },
  "terrain": [
   {
@@ -1422,6 +1422,407 @@
    "needs": [
     "wild",
     "high"
+   ]
+  }
+ ],
+ "sights": [
+  {
+   "text": "washing strung between the windows"
+  },
+  {
+   "text": "smoke rising straight up from the chimneys"
+  },
+  {
+   "text": "pigeons along the roof of the church"
+  },
+  {
+   "text": "fishing boats pulled up on the shingle",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "gulls on every post along the harbour",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "palm trees bent along the seafront",
+   "needs": [
+    "coast",
+    "tropical"
+   ]
+  },
+  {
+   "text": "palm trees bent along the seafront",
+   "needs": [
+    "coast",
+    "warm"
+   ]
+  },
+  {
+   "text": "snow on the peaks above the roofs",
+   "needs": [
+    "high"
+   ]
+  },
+  {
+   "text": "terraced fields stepping down the slope",
+   "needs": [
+    "high"
+   ]
+  },
+  {
+   "text": "cattle wandering down the main street",
+   "to": 1950,
+   "needs": [
+    "village"
+   ]
+  },
+  {
+   "text": "horse-drawn carts in the market square",
+   "to": 1930
+  },
+  {
+   "text": "gas lamps being lit at dusk",
+   "from": 1810,
+   "to": 1930
+  },
+  {
+   "text": "neon signs over the bars",
+   "from": 1920,
+   "needs": [
+    "city"
+   ]
+  },
+  {
+   "text": "cranes on the skyline",
+   "from": 1950,
+   "needs": [
+    "city"
+   ]
+  },
+  {
+   "text": "satellite dishes on every balcony",
+   "from": 1990
+  },
+  {
+   "text": "mopeds parked in rows",
+   "from": 1950,
+   "needs": [
+    "warm"
+   ]
+  },
+  {
+   "text": "street sellers under faded umbrellas",
+   "needs": [
+    "warm"
+   ]
+  },
+  {
+   "text": "street sellers under faded umbrellas",
+   "needs": [
+    "tropical"
+   ]
+  },
+  {
+   "text": "shutters closed against the afternoon heat",
+   "needs": [
+    "warm"
+   ]
+  },
+  {
+   "text": "woodpiles stacked against every wall",
+   "needs": [
+    "cold"
+   ]
+  },
+  {
+   "text": "frost on the inside of the windows",
+   "needs": [
+    "cold"
+   ]
+  },
+  {
+   "text": "grain silos standing over the flat fields",
+   "from": 1880,
+   "needs": [
+    "inland",
+    "low"
+   ]
+  },
+  {
+   "text": "a river brown with the spring melt",
+   "needs": [
+    "inland"
+   ]
+  },
+  {
+   "text": "posters for an election long over",
+   "from": 1900
+  },
+  {
+   "text": "children chasing a dog through the square"
+  },
+  {
+   "text": "old men on a bench outside the bar"
+  },
+  {
+   "text": "a train crawling along the valley",
+   "from": 1840,
+   "needs": [
+    "inland"
+   ]
+  },
+  {
+   "text": "billboards fading in the sun",
+   "from": 1920
+  },
+  {
+   "text": "mud tracked across every doorstep"
+  },
+  {
+   "text": "flowers in tins on the windowsills"
+  },
+  {
+   "text": "a hawk circling high up",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "deer at the edge of the trees",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "a ruined shepherd's hut",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "snowfields above the tree line",
+   "needs": [
+    "wild",
+    "high"
+   ]
+  },
+  {
+   "text": "seals hauled out on the rocks",
+   "needs": [
+    "wild",
+    "coast"
+   ]
+  },
+  {
+   "text": "a tide line of driftwood and rope",
+   "needs": [
+    "wild",
+    "coast"
+   ]
+  },
+  {
+   "text": "a single track winding off into nothing",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "an old mine head rusting in the heather",
+   "from": 1850,
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "a cairn of stones on the ridge",
+   "needs": [
+    "wild",
+    "high"
+   ]
+  },
+  {
+   "text": "reeds bending in long waves",
+   "needs": [
+    "wild",
+    "inland",
+    "low"
+   ]
+  },
+  {
+   "text": "dead trees standing in the water",
+   "needs": [
+    "wild",
+    "inland"
+   ]
+  },
+  {
+   "text": "vultures on a dead tree",
+   "needs": [
+    "wild",
+    "warm"
+   ]
+  },
+  {
+   "text": "a waterfall far off, white against the rock",
+   "needs": [
+    "wild",
+    "high"
+   ]
+  },
+  {
+   "text": "fishing nets drying on the shore",
+   "needs": [
+    "wild",
+    "coast"
+   ]
+  },
+  {
+   "text": "a fence line that goes on for miles",
+   "from": 1850,
+   "needs": [
+    "wild",
+    "inland"
+   ]
+  },
+  {
+   "text": "termite mounds taller than a man",
+   "needs": [
+    "wild",
+    "tropical"
+   ]
+  }
+ ],
+ "light": [
+  {
+   "text": "the light goes gold and low in the evening"
+  },
+  {
+   "text": "grey mist hangs about until noon"
+  },
+  {
+   "text": "the sun is hard and white",
+   "needs": [
+    "warm"
+   ]
+  },
+  {
+   "text": "the sun is hard and white",
+   "needs": [
+    "tropical"
+   ]
+  },
+  {
+   "text": "winter dusk comes blue and early",
+   "needs": [
+    "cold"
+   ]
+  },
+  {
+   "text": "heat shimmers over the road",
+   "from": 1900,
+   "needs": [
+    "warm"
+   ]
+  },
+  {
+   "text": "rain makes everything shine"
+  },
+  {
+   "text": "mist fills the valley in the mornings",
+   "needs": [
+    "high"
+   ]
+  },
+  {
+   "text": "the sea throws light up onto the walls",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "streetlights turn everything orange at night",
+   "from": 1930
+  },
+  {
+   "text": "the sky is huge and the land is flat",
+   "needs": [
+    "inland",
+    "low"
+   ]
+  },
+  {
+   "text": "storm clouds pile up every afternoon",
+   "needs": [
+    "tropical"
+   ]
+  },
+  {
+   "text": "the snow light is so bright it hurts",
+   "needs": [
+    "cold"
+   ]
+  },
+  {
+   "text": "smoke turns the sunsets red",
+   "from": 1800,
+   "needs": [
+    "city"
+   ]
+  },
+  {
+   "text": "cloud shadows race across the slopes",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "the stars come out thick and close",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "low sun cuts through the mist",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "the light changes every few minutes",
+   "needs": [
+    "wild",
+    "coast"
+   ]
+  },
+  {
+   "text": "the sky goes on forever",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "everything is green and dripping",
+   "needs": [
+    "wild",
+    "tropical"
+   ]
+  },
+  {
+   "text": "the snow glares in the sun",
+   "needs": [
+    "wild",
+    "high"
+   ]
+  },
+  {
+   "text": "the heat bleaches the colour out of everything",
+   "needs": [
+    "wild",
+    "warm"
    ]
   }
  ]

@@ -13,7 +13,7 @@ It is the data behind the Randomizer in [The Forge](https://github.com/Bison1881
 | `data/characters/characters.json` | Jobs tagged by era and age, traits, flaws, wants, fears, old wounds, quirks, looks and voices | Written for the Ideabase | CC BY 4.0 |
 | `data/places/towns.json` | 162,000 towns and cities with 1,000 people or more in 246 countries: region, population, position, height, on the sea coast or not | GeoNames; coast from Natural Earth | CC BY 4.0 (credit GeoNames) |
 | `data/places/natural.json` | 3,700 named mountains, ranges, lakes, rivers, deserts, islands, capes, bays and more | Natural Earth | Public domain |
-| `data/places/fictional.json` | Lists for fictional places: terrain, looks, what it is known for, landmarks, trouble, sounds, smells, who goes there, tagged by era, setting, climate and size | Written for the Ideabase | CC BY 4.0 |
+| `data/places/fictional.json` | Lists for fictional places: terrain, looks, what it is known for, landmarks, trouble, sights and light, sounds, smells, who goes there, tagged by era, setting, climate and size | Written for the Ideabase | CC BY 4.0 |
 
 Coming: story ideas.
 
