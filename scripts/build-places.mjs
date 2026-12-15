@@ -182,8 +182,41 @@ const KINDS = {
   gulf: 'gulf', bay: 'bay', strait: 'strait', sound: 'sound', channel: 'channel', lagoon: 'lagoon', fjord: 'fjord', reef: 'reef', sea: 'sea',
 };
 
+/** True when the point is inside the ring (ray casting). */
+function inRing(lon, lat, ring) {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi] = ring[i];
+    const [xj, yj] = ring[j];
+    if (yi > lat !== yj > lat && lon < ((xj - xi) * (lat - yi)) / (yj - yi) + xi) inside = !inside;
+  }
+  return inside;
+}
+
+/** The country a point is in, from Natural Earth's borders (1:10m), or null at sea. */
+async function borders() {
+  const geo = JSON.parse((await get(`${NE}ne_10m_admin_0_countries.geojson`)).toString('utf8'));
+  const shapes = geo.features
+    .map((f) => {
+      const p = f.properties;
+      const cc = [p.ISO_A2_EH, p.ISO_A2, p.WB_A2].find((c) => c && c !== '-99');
+      const polys = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates;
+      const box = polys.flat(2).reduce((b, [x, y]) => [Math.min(b[0], x), Math.min(b[1], y), Math.max(b[2], x), Math.max(b[3], y)], [180, 90, -180, -90]);
+      return { cc, polys, box };
+    })
+    .filter((s) => s.cc);
+  return (lat, lon) => {
+    for (const s of shapes) {
+      if (lon < s.box[0] || lon > s.box[2] || lat < s.box[1] || lat > s.box[3]) continue;
+      for (const poly of s.polys) if (inRing(lon, lat, poly[0]) && !poly.slice(1).some((hole) => inRing(lon, lat, hole))) return s.cc;
+    }
+    return null;
+  };
+}
+
 async function wild(townsByCountry) {
   console.log('Natural Earth places...');
+  const countryAt = await borders();
   const layers = ['ne_10m_geography_regions_points', 'ne_10m_geography_regions_polys', 'ne_10m_geography_regions_elevation_points', 'ne_10m_lakes', 'ne_10m_rivers_lake_centerlines', 'ne_10m_geography_marine_polys'];
   // Nearest town (any size), to give each place a country.
   const grid = new Map();
@@ -211,7 +244,9 @@ async function wild(townsByCountry) {
       const at = pointOf(f);
       if (!at) continue;
       const [lon, lat] = at;
-      const cc = nearest(lat, lon);
+      // Inside a country's borders, or (for seas, bays and straits) the country of the nearest town.
+      const inside = countryAt(lat, lon);
+      const cc = inside && townsByCountry[inside] ? inside : nearest(lat, lon);
       if (!cc) continue; // open ocean and the poles
       const name = cleanName(rawName, cc);
       const key = `${name}|${kind}|${cc}`;
@@ -249,8 +284,8 @@ await writeFile(
     meta: {
       source: 'Natural Earth (naturalearthdata.com), public domain',
       built,
-      format: 'places: [name, kind, country (of the nearest town), latitude, longitude, height in metres or null].',
-      caveats: ['A place that crosses borders (a long river, a big desert) is listed once, under the country of the town nearest its middle.'],
+      format: 'places: [name, kind, country, latitude, longitude, height in metres or null].',
+      caveats: ['The country is the one whose borders hold the place\'s label point (Natural Earth 1:10m), or for seas, bays and straits the country of the nearest town. A place that crosses borders (a long river, a big desert) is listed once.'],
     },
     places: nature,
   })}\n`,

@@ -12,7 +12,7 @@ It is the data behind the Randomizer in [The Forge](https://github.com/Bison1881
 | `data/names/feminine-family.json` | How family names change for women in 14 countries (Ivanov, Ivanova) | Written for the Ideabase | CC BY 4.0 |
 | `data/characters/characters.json` | Jobs tagged by era and age, traits, flaws, wants, fears, old wounds, quirks, looks and voices | Written for the Ideabase | CC BY 4.0 |
 | `data/places/towns.json` | 162,000 towns and cities with 1,000 people or more in 246 countries: region, population, position, height, on the sea coast or not | GeoNames; coast from Natural Earth | CC BY 4.0 (credit GeoNames) |
-| `data/places/natural.json` | 3,600 named mountains, ranges, lakes, rivers, deserts, islands, capes, bays and more | Natural Earth | Public domain |
+| `data/places/natural.json` | 3,700 named mountains, ranges, lakes, rivers, deserts, islands, capes, bays and more | Natural Earth | Public domain |
 | `data/places/fictional.json` | Lists for fictional places: terrain, looks, what it is known for, landmarks, trouble, sounds, smells, who goes there, tagged by era, setting, climate and size | Written for the Ideabase | CC BY 4.0 |
 
 Coming: story ideas.
@@ -44,7 +44,7 @@ Things to know:
 
 `data/places/towns.json` lists, for each country, `regions` (first-level divisions such as states) and `towns`: `[name, region index, population, latitude, longitude, height in metres or null, on the sea coast (1 or 0)]`, largest first. Populations are today's. "On the coast" means within 8 km of the sea coastline (lake shores do not count). Rebuild with `node scripts/build-places.mjs`.
 
-`data/places/natural.json` lists `[name, kind, country, latitude, longitude, height or null]`. Natural Earth does not give countries, so each place takes the country of the nearest town; a long river or a big desert is listed once.
+`data/places/natural.json` lists `[name, kind, country, latitude, longitude, height or null]`. Each place takes the country whose borders hold its label point (Natural Earth borders), or for seas, bays and straits the country of the nearest town; a long river or a big desert is listed once.
 
 `data/places/fictional.json` is for making places up. Items carry `from` and `to` years and `needs` (a setting: coast, inland, high or low; a climate: tropical, warm, temperate or cold; a size: village, town or city), so a lighthouse only appears on a coast and a call centre never appears before 1990.
 
