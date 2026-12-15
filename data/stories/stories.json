@@ -1,0 +1,1714 @@
+{
+ "meta": {
+  "licence": "CC BY 4.0",
+  "credit": "Writer's Ideabase (https://github.com/Bison1881/writers-ideabase)",
+  "about": "Lists for story ideas. A premise reads \"When <incident>, <lead> must <goal> before <clock>, or lose <stake>.\" The conflict reads \"<lead> wants to <goal>, but <opposition>.\" Items may carry from and to years and genres (keys of genres); no genres means any genre. Turning points carry dir (up or down) for the story shapes."
+ },
+ "genres": {
+  "western": "Western",
+  "mystery": "Mystery",
+  "thriller": "Thriller",
+  "crime": "Crime",
+  "romance": "Romance",
+  "literary": "Literary",
+  "historical": "Historical",
+  "fantasy": "Fantasy",
+  "scifi": "Science fiction",
+  "horror": "Horror",
+  "adventure": "Adventure",
+  "war": "War",
+  "family": "Family saga",
+  "coming-of-age": "Coming of age",
+  "comedy": "Comedy"
+ },
+ "incidents": [
+  {
+   "text": "a stranger rides in on a dead man's horse",
+   "from": 1700,
+   "to": 1920,
+   "genres": [
+    "western",
+    "mystery"
+   ]
+  },
+  {
+   "text": "the bank takes the land the family has worked for three generations",
+   "from": 1850,
+   "genres": [
+    "western",
+    "family",
+    "literary"
+   ]
+  },
+  {
+   "text": "a body turns up in the river below the mill",
+   "genres": [
+    "mystery",
+    "crime"
+   ]
+  },
+  {
+   "text": "a letter arrives, written years ago by someone long dead",
+   "genres": [
+    "mystery",
+    "family",
+    "literary"
+   ]
+  },
+  {
+   "text": "the only doctor for fifty miles disappears",
+   "from": 1800,
+   "genres": [
+    "mystery",
+    "western",
+    "thriller"
+   ]
+  },
+  {
+   "text": "a child goes missing during the town fair",
+   "genres": [
+    "mystery",
+    "crime",
+    "thriller",
+    "horror"
+   ]
+  },
+  {
+   "text": "a fire destroys the town's only school",
+   "from": 1800,
+   "genres": [
+    "literary",
+    "family",
+    "western"
+   ]
+  },
+  {
+   "text": "a sealed room is opened for the first time in a hundred years",
+   "genres": [
+    "mystery",
+    "horror",
+    "fantasy"
+   ]
+  },
+  {
+   "text": "war comes to the valley",
+   "genres": [
+    "war",
+    "historical",
+    "family"
+   ]
+  },
+  {
+   "text": "the soldiers come home, and one of them is not who he says he is",
+   "genres": [
+    "war",
+    "mystery",
+    "historical"
+   ]
+  },
+  {
+   "text": "an old enemy walks back into town",
+   "genres": [
+    "western",
+    "crime",
+    "thriller"
+   ]
+  },
+  {
+   "text": "a will leaves everything to a person nobody has heard of",
+   "from": 1700,
+   "genres": [
+    "mystery",
+    "family",
+    "comedy"
+   ]
+  },
+  {
+   "text": "a wedding is called off on the morning of the day",
+   "genres": [
+    "romance",
+    "comedy",
+    "family"
+   ]
+  },
+  {
+   "text": "two rivals are forced to share a house for one winter",
+   "genres": [
+    "romance",
+    "comedy"
+   ]
+  },
+  {
+   "text": "an old love comes back to town engaged to someone else",
+   "genres": [
+    "romance",
+    "literary"
+   ]
+  },
+  {
+   "text": "a ship comes into harbour with no one on board",
+   "genres": [
+    "mystery",
+    "horror",
+    "adventure"
+   ]
+  },
+  {
+   "text": "the mine collapses with forty men inside",
+   "from": 1800,
+   "genres": [
+    "historical",
+    "literary",
+    "family"
+   ]
+  },
+  {
+   "text": "a witness to a murder asks the lead for help, then vanishes",
+   "genres": [
+    "crime",
+    "thriller",
+    "mystery"
+   ]
+  },
+  {
+   "text": "a fortune in stolen money is found under the floor of a church",
+   "from": 1850,
+   "genres": [
+    "crime",
+    "comedy",
+    "western"
+   ]
+  },
+  {
+   "text": "a sickness spreads through the town and no one knows where it started",
+   "genres": [
+    "horror",
+    "historical",
+    "thriller"
+   ]
+  },
+  {
+   "text": "the river floods and washes up something that was meant to stay buried",
+   "genres": [
+    "mystery",
+    "horror",
+    "crime"
+   ]
+  },
+  {
+   "text": "a map turns up in a dead sailor's sea chest",
+   "to": 1950,
+   "genres": [
+    "adventure",
+    "fantasy"
+   ]
+  },
+  {
+   "text": "a prophecy names the wrong person",
+   "genres": [
+    "fantasy",
+    "comedy"
+   ]
+  },
+  {
+   "text": "the old king dies without naming an heir",
+   "to": 1800,
+   "genres": [
+    "fantasy",
+    "historical"
+   ]
+  },
+  {
+   "text": "the magic everyone relies on starts to fail",
+   "genres": [
+    "fantasy"
+   ]
+  },
+  {
+   "text": "a door appears where no door should be",
+   "genres": [
+    "fantasy",
+    "horror"
+   ]
+  },
+  {
+   "text": "a signal comes from a part of the sky that should be empty",
+   "from": 1950,
+   "genres": [
+    "scifi"
+   ]
+  },
+  {
+   "text": "the colony ship wakes its crew forty years early",
+   "from": 2050,
+   "genres": [
+    "scifi",
+    "thriller"
+   ]
+  },
+  {
+   "text": "a machine starts asking questions it was never built to ask",
+   "from": 1990,
+   "genres": [
+    "scifi",
+    "literary"
+   ]
+  },
+  {
+   "text": "the power goes out across the whole country and stays out",
+   "from": 1950,
+   "genres": [
+    "thriller",
+    "scifi"
+   ]
+  },
+  {
+   "text": "a recording surfaces that proves the official story was a lie",
+   "from": 1950,
+   "genres": [
+    "thriller",
+    "crime",
+    "mystery"
+   ]
+  },
+  {
+   "text": "a video of the lead doing something terrible spreads overnight",
+   "from": 2005,
+   "genres": [
+    "thriller"
+   ]
+  },
+  {
+   "text": "a phone call comes from a number that belonged to someone dead",
+   "from": 1950,
+   "genres": [
+    "horror",
+    "mystery",
+    "thriller"
+   ]
+  },
+  {
+   "text": "the factory that feeds the whole town announces it is closing",
+   "from": 1850,
+   "genres": [
+    "literary",
+    "family"
+   ]
+  },
+  {
+   "text": "a parent dies, and the funeral brings the whole family back together",
+   "genres": [
+    "family",
+    "literary",
+    "comedy"
+   ]
+  },
+  {
+   "text": "a sibling comes home after twenty years without a word",
+   "genres": [
+    "family",
+    "literary"
+   ]
+  },
+  {
+   "text": "a summer job turns into something much bigger",
+   "from": 1900,
+   "genres": [
+    "coming-of-age",
+    "comedy",
+    "adventure"
+   ]
+  },
+  {
+   "text": "the first day at a new school goes badly wrong",
+   "from": 1870,
+   "genres": [
+    "coming-of-age",
+    "comedy"
+   ]
+  },
+  {
+   "text": "a secret about who the real father is comes out at a family dinner",
+   "genres": [
+    "family",
+    "literary",
+    "comedy"
+   ]
+  },
+  {
+   "text": "a hurricane traps a dozen strangers in a roadside motel",
+   "from": 1930,
+   "genres": [
+    "thriller",
+    "horror",
+    "comedy"
+   ]
+  },
+  {
+   "text": "a train is stopped by snow halfway across the mountains",
+   "from": 1850,
+   "genres": [
+    "mystery",
+    "thriller",
+    "romance"
+   ]
+  },
+  {
+   "text": "the town votes to drown the valley for a new dam",
+   "from": 1900,
+   "genres": [
+    "literary",
+    "western",
+    "family"
+   ]
+  },
+  {
+   "text": "a cattle drive loses its trail boss on the first night",
+   "from": 1860,
+   "to": 1900,
+   "genres": [
+    "western",
+    "adventure"
+   ]
+  },
+  {
+   "text": "the railroad is coming, and it needs this exact piece of land",
+   "from": 1840,
+   "to": 1920,
+   "genres": [
+    "western",
+    "historical"
+   ]
+  },
+  {
+   "text": "a preacher arrives and half the town starts to follow him",
+   "genres": [
+    "western",
+    "literary",
+    "horror"
+   ]
+  },
+  {
+   "text": "a famous outlaw is reported dead, then seen alive",
+   "from": 1850,
+   "to": 1930,
+   "genres": [
+    "western",
+    "mystery"
+   ]
+  },
+  {
+   "text": "the lighthouse keeper stops lighting the lamp",
+   "from": 1800,
+   "genres": [
+    "mystery",
+    "literary",
+    "horror"
+   ]
+  },
+  {
+   "text": "a gift arrives from someone who should not know where the lead lives",
+   "genres": [
+    "thriller",
+    "horror",
+    "crime"
+   ]
+  },
+  {
+   "text": "the lead is accused of a crime committed by someone they love",
+   "genres": [
+    "crime",
+    "family",
+    "literary"
+   ]
+  },
+  {
+   "text": "a ransom note arrives for someone no one knew was missing",
+   "from": 1850,
+   "genres": [
+    "crime",
+    "mystery",
+    "thriller"
+   ]
+  },
+  {
+   "text": "an expedition goes into the mountains and only one person comes back",
+   "genres": [
+    "adventure",
+    "horror",
+    "mystery"
+   ]
+  },
+  {
+   "text": "the harvest fails for the second year running",
+   "genres": [
+    "historical",
+    "family",
+    "literary"
+   ]
+  },
+  {
+   "text": "a ship's crew mutinies far from any port",
+   "to": 1950,
+   "genres": [
+    "adventure",
+    "historical"
+   ]
+  },
+  {
+   "text": "the lead wins a fortune and loses every friend within a month",
+   "from": 1900,
+   "genres": [
+    "comedy",
+    "literary"
+   ]
+  },
+  {
+   "text": "an invitation arrives to a party at a house that burned down years ago",
+   "genres": [
+    "horror",
+    "mystery"
+   ]
+  },
+  {
+   "text": "a peace treaty is signed, and someone wants it broken by spring",
+   "genres": [
+    "war",
+    "thriller",
+    "historical",
+    "fantasy"
+   ]
+  },
+  {
+   "text": "the lead is left in charge of a business they know nothing about",
+   "from": 1800,
+   "genres": [
+    "comedy",
+    "family"
+   ]
+  },
+  {
+   "text": "a stranger saves the lead's life and asks for nothing in return",
+   "genres": [
+    "romance",
+    "western",
+    "thriller"
+   ]
+  },
+  {
+   "text": "a hospital ward is quarantined with the lead inside",
+   "from": 1900,
+   "genres": [
+    "thriller",
+    "literary",
+    "horror"
+   ]
+  },
+  {
+   "text": "an old case is reopened because of new evidence",
+   "from": 1900,
+   "genres": [
+    "crime",
+    "mystery"
+   ]
+  }
+ ],
+ "goals": [
+  {
+   "text": "find out who killed the man in the river",
+   "genres": [
+    "mystery",
+    "crime"
+   ]
+  },
+  {
+   "text": "get the family through one more winter",
+   "genres": [
+    "family",
+    "historical",
+    "literary",
+    "western"
+   ]
+  },
+  {
+   "text": "clear a name that everyone else has already given up on",
+   "genres": [
+    "crime",
+    "mystery",
+    "western"
+   ]
+  },
+  {
+   "text": "bring a missing child home",
+   "genres": [
+    "thriller",
+    "mystery",
+    "crime"
+   ]
+  },
+  {
+   "text": "keep a promise made to a dying friend",
+   "genres": [
+    "western",
+    "literary",
+    "war",
+    "adventure"
+   ]
+  },
+  {
+   "text": "hold the town together long enough for help to come",
+   "genres": [
+    "western",
+    "war",
+    "horror"
+   ]
+  },
+  {
+   "text": "win back the one person they were too proud to keep",
+   "genres": [
+    "romance",
+    "literary"
+   ]
+  },
+  {
+   "text": "choose between the person they love and the place they belong",
+   "genres": [
+    "romance",
+    "literary",
+    "family"
+   ]
+  },
+  {
+   "text": "get across the border with the one thing that proves the truth",
+   "genres": [
+    "thriller",
+    "war",
+    "adventure"
+   ]
+  },
+  {
+   "text": "find the money before the people who lost it do",
+   "genres": [
+    "crime",
+    "comedy",
+    "thriller"
+   ]
+  },
+  {
+   "text": "save the farm",
+   "genres": [
+    "family",
+    "western"
+   ]
+  },
+  {
+   "text": "expose the person everyone trusts most",
+   "genres": [
+    "thriller",
+    "crime",
+    "mystery"
+   ]
+  },
+  {
+   "text": "put an old wrong right",
+   "genres": [
+    "literary",
+    "western"
+   ]
+  },
+  {
+   "text": "survive until morning",
+   "genres": [
+    "horror",
+    "thriller"
+   ]
+  },
+  {
+   "text": "finish what a parent started",
+   "genres": [
+    "family",
+    "adventure",
+    "literary"
+   ]
+  },
+  {
+   "text": "stop the war before it starts",
+   "genres": [
+    "war",
+    "fantasy",
+    "thriller"
+   ]
+  },
+  {
+   "text": "find the way home",
+   "genres": [
+    "adventure",
+    "fantasy",
+    "scifi",
+    "war"
+   ]
+  },
+  {
+   "text": "learn the truth about where they came from",
+   "genres": [
+    "family",
+    "mystery",
+    "fantasy",
+    "coming-of-age"
+   ]
+  },
+  {
+   "text": "keep a secret that would ruin the people they love",
+   "genres": [
+    "literary",
+    "family",
+    "thriller"
+   ]
+  },
+  {
+   "text": "break a curse that runs in the family",
+   "genres": [
+    "fantasy",
+    "horror"
+   ]
+  },
+  {
+   "text": "make it to the end of the season without being found out",
+   "genres": [
+    "comedy",
+    "coming-of-age",
+    "romance"
+   ]
+  },
+  {
+   "text": "stand up to the people who run the town",
+   "genres": [
+    "western",
+    "literary",
+    "crime"
+   ]
+  },
+  {
+   "text": "get the crew home alive",
+   "genres": [
+    "adventure",
+    "war",
+    "scifi"
+   ]
+  },
+  {
+   "text": "prove the machine is more than a machine",
+   "from": 1990,
+   "genres": [
+    "scifi"
+   ]
+  },
+  {
+   "text": "find out what really happened that night",
+   "genres": [
+    "mystery",
+    "thriller",
+    "horror"
+   ]
+  },
+  {
+   "text": "choose a side",
+   "genres": [
+    "war",
+    "historical",
+    "fantasy"
+   ]
+  },
+  {
+   "text": "forgive someone who has not asked for it",
+   "genres": [
+    "literary",
+    "family"
+   ]
+  },
+  {
+   "text": "win the one fight that matters",
+   "genres": [
+    "western",
+    "adventure"
+   ]
+  },
+  {
+   "text": "pass as someone they are not",
+   "genres": [
+    "comedy",
+    "thriller",
+    "historical"
+   ]
+  },
+  {
+   "text": "rebuild what the fire took",
+   "genres": [
+    "family",
+    "literary"
+   ]
+  }
+ ],
+ "clocks": [
+  {
+   "text": "the river freezes"
+  },
+  {
+   "text": "the first snow closes the pass"
+  },
+  {
+   "text": "the trial starts on Monday",
+   "from": 1700
+  },
+  {
+   "text": "the election",
+   "from": 1800
+  },
+  {
+   "text": "the baby comes"
+  },
+  {
+   "text": "the ship sails at dawn"
+  },
+  {
+   "text": "the harvest rots in the field"
+  },
+  {
+   "text": "the money runs out"
+  },
+  {
+   "text": "the soldiers arrive"
+  },
+  {
+   "text": "the wedding"
+  },
+  {
+   "text": "the end of the summer"
+  },
+  {
+   "text": "the rains come"
+  },
+  {
+   "text": "the stranger leaves town"
+  },
+  {
+   "text": "the last train out",
+   "from": 1840
+  },
+  {
+   "text": "the bank forecloses",
+   "from": 1850
+  },
+  {
+   "text": "the witness changes their story"
+  },
+  {
+   "text": "the moon is full",
+   "genres": [
+    "fantasy",
+    "horror"
+   ]
+  },
+  {
+   "text": "the reactor fails",
+   "from": 1950,
+   "genres": [
+    "scifi",
+    "thriller"
+   ]
+  },
+  {
+   "text": "the oxygen runs out",
+   "from": 1950,
+   "genres": [
+    "scifi",
+    "thriller"
+   ]
+  },
+  {
+   "text": "the news breaks",
+   "from": 1850
+  },
+  {
+   "text": "the funeral"
+  },
+  {
+   "text": "the old man dies and takes the secret with him"
+  },
+  {
+   "text": "the storm hits"
+  },
+  {
+   "text": "the deadline the kidnappers set",
+   "genres": [
+    "crime",
+    "thriller"
+   ]
+  },
+  {
+   "text": "the war reaches the valley",
+   "genres": [
+    "war",
+    "historical"
+   ]
+  },
+  {
+   "text": "the sun comes up",
+   "genres": [
+    "horror",
+    "thriller"
+   ]
+  }
+ ],
+ "stakes": [
+  {
+   "text": "the farm"
+  },
+  {
+   "text": "the only family left"
+  },
+  {
+   "text": "the trust of the whole town"
+  },
+  {
+   "text": "a life that took years to build"
+  },
+  {
+   "text": "the one person who ever believed in them"
+  },
+  {
+   "text": "everything the family has worked for"
+  },
+  {
+   "text": "the right to stay"
+  },
+  {
+   "text": "any chance of being forgiven"
+  },
+  {
+   "text": "a child"
+  },
+  {
+   "text": "their freedom"
+  },
+  {
+   "text": "the town itself"
+  },
+  {
+   "text": "their good name"
+  },
+  {
+   "text": "the truth, for good"
+  },
+  {
+   "text": "a love that only comes once"
+  },
+  {
+   "text": "their life"
+  },
+  {
+   "text": "their mind",
+   "genres": [
+    "horror"
+   ]
+  },
+  {
+   "text": "the peace",
+   "genres": [
+    "war",
+    "fantasy"
+   ]
+  },
+  {
+   "text": "the crew",
+   "genres": [
+    "scifi",
+    "adventure"
+   ]
+  },
+  {
+   "text": "the business",
+   "from": 1800,
+   "genres": [
+    "comedy",
+    "family"
+   ]
+  },
+  {
+   "text": "the house",
+   "genres": [
+    "family",
+    "horror"
+   ]
+  }
+ ],
+ "opposition": [
+  {
+   "text": "the one person who can help is the one who wronged them"
+  },
+  {
+   "text": "the law is on the wrong side",
+   "genres": [
+    "western",
+    "crime"
+   ]
+  },
+  {
+   "text": "the town would rather not know"
+  },
+  {
+   "text": "the truth would hurt someone they love"
+  },
+  {
+   "text": "a rival wants the same thing and will not play fair"
+  },
+  {
+   "text": "the land itself seems to fight back",
+   "genres": [
+    "western",
+    "horror",
+    "adventure"
+   ]
+  },
+  {
+   "text": "they have done something they cannot admit"
+  },
+  {
+   "text": "every ally has a price"
+  },
+  {
+   "text": "nobody believes them"
+  },
+  {
+   "text": "the people in charge are the ones behind it",
+   "genres": [
+    "thriller",
+    "crime"
+   ]
+  },
+  {
+   "text": "they are falling for the person they should be stopping",
+   "genres": [
+    "romance",
+    "thriller",
+    "crime"
+   ]
+  },
+  {
+   "text": "the past keeps coming back in the shape of an old friend"
+  },
+  {
+   "text": "a family loyalty pulls the other way",
+   "genres": [
+    "family",
+    "crime",
+    "literary"
+   ]
+  },
+  {
+   "text": "time is running out faster than anyone admits"
+  },
+  {
+   "text": "something in the house does not want them to leave",
+   "genres": [
+    "horror"
+   ]
+  },
+  {
+   "text": "the enemy is someone they used to be",
+   "genres": [
+    "literary",
+    "war"
+   ]
+  },
+  {
+   "text": "the rules they live by would have to break",
+   "genres": [
+    "western",
+    "literary"
+   ]
+  },
+  {
+   "text": "winning means becoming the thing they hate"
+  },
+  {
+   "text": "a storm and a broken leg come in the same week",
+   "genres": [
+    "comedy",
+    "adventure"
+   ]
+  },
+  {
+   "text": "their own pride gets in the way at every turn"
+  },
+  {
+   "text": "the magic asks for a price no one will name",
+   "genres": [
+    "fantasy"
+   ]
+  },
+  {
+   "text": "the machines are watching everything",
+   "from": 1990,
+   "genres": [
+    "scifi",
+    "thriller"
+   ]
+  },
+  {
+   "text": "the other side has better guns and fewer doubts",
+   "genres": [
+    "war",
+    "western"
+   ]
+  },
+  {
+   "text": "their family thinks they are making a fool of themselves",
+   "genres": [
+    "comedy",
+    "romance",
+    "coming-of-age",
+    "family"
+   ]
+  }
+ ],
+ "beats": {
+  "opening": [
+   {
+    "text": "An ordinary day that is already going wrong in small ways."
+   },
+   {
+    "text": "The lead at work, good at it and quietly unhappy."
+   },
+   {
+    "text": "A family meal where nobody says what they mean."
+   },
+   {
+    "text": "The lead keeps a small promise, which shows the kind of person they are."
+   },
+   {
+    "text": "The town, seen from the lead's window, before anything changes."
+   },
+   {
+    "text": "A habit the lead will have to give up by the end."
+   },
+   {
+    "text": "The lead turns down something they want, out of fear."
+   },
+   {
+    "text": "A funeral or a market day: everyone in one place."
+   }
+  ],
+  "turn": [
+   {
+    "text": "The lead makes a choice that cannot be taken back."
+   },
+   {
+    "text": "A trusted friend turns out to be working for the other side.",
+    "dir": "down"
+   },
+   {
+    "text": "The lead finds the first real clue, and someone sees them find it.",
+    "dir": "down",
+    "genres": [
+     "mystery",
+     "crime",
+     "thriller"
+    ]
+   },
+   {
+    "text": "A stranger offers help at a price.",
+    "dir": "up"
+   },
+   {
+    "text": "The lead is blamed for what the enemy did.",
+    "dir": "down"
+   },
+   {
+    "text": "The lead leaves home for the first time.",
+    "genres": [
+     "adventure",
+     "coming-of-age",
+     "fantasy"
+    ]
+   },
+   {
+    "text": "The plan works, and that is the problem: now everyone knows.",
+    "dir": "down"
+   },
+   {
+    "text": "An enemy becomes an ally for one night.",
+    "dir": "up"
+   },
+   {
+    "text": "The lead says yes to something they swore they never would."
+   },
+   {
+    "text": "A kiss that should not have happened.",
+    "genres": [
+     "romance"
+    ]
+   },
+   {
+    "text": "Someone dies because of a choice the lead made.",
+    "dir": "down"
+   },
+   {
+    "text": "The lead finds the piece everyone else missed.",
+    "dir": "up"
+   }
+  ],
+  "midpoint": [
+   {
+    "text": "A false victory: the lead gets what they wanted and it is not enough.",
+    "dir": "up"
+   },
+   {
+    "text": "A false defeat: everything seems lost, but the lead learns something the enemy does not know.",
+    "dir": "down"
+   },
+   {
+    "text": "The truth comes out and, for once, people listen.",
+    "dir": "up"
+   },
+   {
+    "text": "The lead stops running and turns to face it.",
+    "dir": "up"
+   },
+   {
+    "text": "A secret from the past comes out in public.",
+    "dir": "down"
+   },
+   {
+    "text": "The real enemy shows their face.",
+    "dir": "down"
+   },
+   {
+    "text": "The lead and the love interest stop pretending.",
+    "dir": "up",
+    "genres": [
+     "romance"
+    ]
+   },
+   {
+    "text": "The lead loses the one thing that made the goal possible.",
+    "dir": "down"
+   },
+   {
+    "text": "The lead realises the goal was the wrong one all along."
+   },
+   {
+    "text": "Someone the lead saved earlier comes back to return the favour.",
+    "dir": "up"
+   }
+  ],
+  "dark": [
+   {
+    "text": "Alone, beaten and out of ideas: the lowest point.",
+    "dir": "down"
+   },
+   {
+    "text": "The lead walks away from everyone who tried to help.",
+    "dir": "down"
+   },
+   {
+    "text": "The person the lead was protecting turns on them.",
+    "dir": "down"
+   },
+   {
+    "text": "The lead is locked up, run out of town or left for dead.",
+    "dir": "down"
+   },
+   {
+    "text": "The lead gets the chance to give up and keep what is left, and almost takes it.",
+    "dir": "down"
+   },
+   {
+    "text": "A death, and the lead blames themselves.",
+    "dir": "down"
+   },
+   {
+    "text": "The lead becomes the thing they were fighting, for one terrible hour.",
+    "dir": "down"
+   },
+   {
+    "text": "The fire, the flood or the bank takes the last of it.",
+    "dir": "down"
+   }
+  ],
+  "climax": {
+   "happy": [
+    {
+     "text": "The lead risks everything on one move, and it works."
+    },
+    {
+     "text": "The lead tells the whole truth, in front of everyone, and it turns the room."
+    },
+    {
+     "text": "Help comes from the last person anyone expected, because of who the lead has become."
+    },
+    {
+     "text": "The lead outthinks the enemy instead of outfighting them."
+    }
+   ],
+   "sad": [
+    {
+     "text": "The lead wins the fight and loses the reason for it."
+    },
+    {
+     "text": "The lead makes the right choice and pays for it with everything."
+    },
+    {
+     "text": "The truth comes out too late to save anyone."
+    },
+    {
+     "text": "The lead walks into the trap with open eyes, to save someone else."
+    }
+   ],
+   "bittersweet": [
+    {
+     "text": "The lead gets what they came for and gives up what they love to keep it."
+    },
+    {
+     "text": "The lead wins, and someone else pays the price."
+    },
+    {
+     "text": "The lead lets the enemy go, and that mercy costs them."
+    },
+    {
+     "text": "The lead saves the town and loses their place in it."
+    }
+   ],
+   "open": [
+    {
+     "text": "The lead makes a choice, and we do not see what it costs."
+    },
+    {
+     "text": "The fight ends with nobody sure who won."
+    },
+    {
+     "text": "The lead walks away from the final fight, and the story lets them."
+    },
+    {
+     "text": "The truth comes out, and the lead has to decide what to do with it."
+    }
+   ]
+  },
+  "ending": {
+   "happy": [
+    {
+     "text": "A new life, earned the hard way."
+    },
+    {
+     "text": "The family at the table again, one chair different."
+    },
+    {
+     "text": "The lead keeps the promise from the first page."
+    },
+    {
+     "text": "The town goes on, a little better than it was."
+    }
+   ],
+   "sad": [
+    {
+     "text": "Someone else tells the lead's story, years later."
+    },
+    {
+     "text": "The lead stays, alone, in the place they tried to save."
+    },
+    {
+     "text": "The world goes on as if nothing happened."
+    },
+    {
+     "text": "A grave, a letter and a life that could have been."
+    }
+   ],
+   "bittersweet": [
+    {
+     "text": "The lead leaves, and looks back once."
+    },
+    {
+     "text": "Peace, and an empty place where someone should be."
+    },
+    {
+     "text": "The lead is free, and has nowhere to go."
+    },
+    {
+     "text": "A small kindness that shows the lead has changed."
+    }
+   ],
+   "open": [
+    {
+     "text": "A knock at the door."
+    },
+    {
+     "text": "The lead on the road, heading somewhere new."
+    },
+    {
+     "text": "One question left unanswered, on purpose."
+    },
+    {
+     "text": "The first page again, but the lead is someone else now."
+    }
+   ]
+  }
+ },
+ "shapes": [
+  {
+   "name": "Rags to riches",
+   "about": "a steady rise",
+   "dirs": [
+    "up",
+    "up",
+    "up"
+   ],
+   "endings": [
+    "happy"
+   ]
+  },
+  {
+   "name": "Man in a hole",
+   "about": "a fall, then a climb back out",
+   "dirs": [
+    "down",
+    "down",
+    "up"
+   ],
+   "endings": [
+    "happy",
+    "bittersweet"
+   ]
+  },
+  {
+   "name": "Cinderella",
+   "about": "a rise, a fall, then a greater rise",
+   "dirs": [
+    "up",
+    "down",
+    "up"
+   ],
+   "endings": [
+    "happy"
+   ]
+  },
+  {
+   "name": "Icarus",
+   "about": "a rise, then a fall",
+   "dirs": [
+    "up",
+    "up",
+    "down"
+   ],
+   "endings": [
+    "sad",
+    "bittersweet"
+   ]
+  },
+  {
+   "name": "Oedipus",
+   "about": "a fall, a rise, then a greater fall",
+   "dirs": [
+    "down",
+    "up",
+    "down"
+   ],
+   "endings": [
+    "sad"
+   ]
+  },
+  {
+   "name": "Tragedy",
+   "about": "a steady fall",
+   "dirs": [
+    "down",
+    "down",
+    "down"
+   ],
+   "endings": [
+    "sad"
+   ]
+  },
+  {
+   "name": "Long climb",
+   "about": "a fall, a climb, a fall, and an open last step",
+   "dirs": [
+    "down",
+    "up",
+    "down"
+   ],
+   "endings": [
+    "open",
+    "bittersweet"
+   ]
+  }
+ ],
+ "twists": [
+  {
+   "text": "The person the lead is protecting is the one behind it all."
+  },
+  {
+   "text": "The villain was right about one thing that matters."
+  },
+  {
+   "text": "The lead caused the disaster that starts the story, and does not remember."
+  },
+  {
+   "text": "The two people the lead is torn between are working together."
+  },
+  {
+   "text": "The dead man is not dead.",
+   "genres": [
+    "mystery",
+    "crime",
+    "western",
+    "thriller"
+   ]
+  },
+  {
+   "text": "The letter was written by the lead's own parent.",
+   "genres": [
+    "mystery",
+    "family"
+   ]
+  },
+  {
+   "text": "The town has been keeping the same secret for fifty years.",
+   "genres": [
+    "mystery",
+    "horror",
+    "literary",
+    "western"
+   ]
+  },
+  {
+   "text": "The lead is the heir everyone has been looking for.",
+   "genres": [
+    "fantasy",
+    "family",
+    "historical"
+   ]
+  },
+  {
+   "text": "The ally is a spy, but for the lead's side."
+  },
+  {
+   "text": "The cure is worse than the sickness.",
+   "genres": [
+    "horror",
+    "scifi",
+    "thriller"
+   ]
+  },
+  {
+   "text": "The ghost is trying to warn them.",
+   "genres": [
+    "horror"
+   ]
+  },
+  {
+   "text": "The map leads back home.",
+   "genres": [
+    "adventure",
+    "fantasy"
+   ]
+  },
+  {
+   "text": "The love interest knew who the lead was from the start.",
+   "genres": [
+    "romance"
+   ]
+  },
+  {
+   "text": "The war ended weeks ago, and no one told them.",
+   "genres": [
+    "war"
+   ]
+  },
+  {
+   "text": "The crime happened, but not the way everyone remembers.",
+   "genres": [
+    "crime",
+    "mystery"
+   ]
+  },
+  {
+   "text": "The lead is not the hero of this story: the quiet side character is."
+  },
+  {
+   "text": "The money was never real.",
+   "genres": [
+    "crime",
+    "comedy"
+   ]
+  },
+  {
+   "text": "The machine has been protecting them all along.",
+   "from": 1990,
+   "genres": [
+    "scifi"
+   ]
+  },
+  {
+   "text": "The child who went missing comes back, grown, for revenge.",
+   "genres": [
+    "thriller",
+    "horror",
+    "crime"
+   ]
+  },
+  {
+   "text": "The enemy is family."
+  },
+  {
+   "text": "The prophecy was invented to keep the people quiet.",
+   "genres": [
+    "fantasy"
+   ]
+  },
+  {
+   "text": "Everyone at the dinner had a reason to do it.",
+   "genres": [
+    "mystery",
+    "comedy"
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "name": "Redemption",
+   "question": "Can someone who did a terrible thing earn the right to be forgiven?"
+  },
+  {
+   "name": "Loyalty",
+   "question": "What do we owe the people who made us, when they are wrong?"
+  },
+  {
+   "name": "Grief",
+   "question": "How do you go on living in a world that someone is missing from?"
+  },
+  {
+   "name": "Belonging",
+   "question": "Is home the place you are from, or the people who claim you?"
+  },
+  {
+   "name": "Power",
+   "question": "Does power change people, or only show who they were?"
+  },
+  {
+   "name": "Revenge",
+   "question": "Does getting even ever put anything right?"
+  },
+  {
+   "name": "Forgiveness",
+   "question": "Who is forgiveness really for?"
+  },
+  {
+   "name": "Ambition",
+   "question": "How much is worth giving up to get what you want?"
+  },
+  {
+   "name": "Survival",
+   "question": "What is left of a person who will do anything to live?"
+  },
+  {
+   "name": "Faith and doubt",
+   "question": "What do you hold on to when the thing you believed in fails you?"
+  },
+  {
+   "name": "Coming home",
+   "question": "Can you go back to a place that has gone on without you?"
+  },
+  {
+   "name": "Justice",
+   "question": "What should a good person do when the law is wrong?"
+  },
+  {
+   "name": "Love and duty",
+   "question": "What happens when the heart wants one thing and a promise demands another?"
+  },
+  {
+   "name": "Identity",
+   "question": "Are we who we were born, or who we choose to be?"
+  },
+  {
+   "name": "Truth",
+   "question": "Is a kind lie ever better than a cruel truth?"
+  },
+  {
+   "name": "Freedom",
+   "question": "What would you give up to be free, and would you still be you?"
+  }
+ ],
+ "titles": {
+  "patterns": [
+   "The {adj} {noun}",
+   "{adj} {noun}",
+   "The {noun} of {place}",
+   "A {noun} for {lead}",
+   "{noun} at {place}",
+   "The {noun}",
+   "{lead}'s {noun}",
+   "All the {adj} {plural}"
+  ],
+  "adjectives": [
+   "Last",
+   "Long",
+   "Quiet",
+   "Hollow",
+   "Burning",
+   "Broken",
+   "Iron",
+   "Narrow",
+   "Bitter",
+   "Small",
+   "Cold",
+   "Lost",
+   "Hard",
+   "Wild",
+   "Late",
+   "Second",
+   "Empty",
+   "Silver",
+   "Dark",
+   "High"
+  ],
+  "nouns": [
+   "Season",
+   "River",
+   "Reckoning",
+   "Road",
+   "Winter",
+   "Debt",
+   "Promise",
+   "Crossing",
+   "Silence",
+   "Harvest",
+   "Ledger",
+   "House",
+   "Country",
+   "Mercy",
+   "Hour",
+   "Fire",
+   "Ground",
+   "Water",
+   "Light",
+   "Return",
+   "Summer",
+   "Fever",
+   "Inheritance",
+   "Shore"
+  ],
+  "plurals": [
+   "Rivers",
+   "Roads",
+   "Winters",
+   "Promises",
+   "Debts",
+   "Fires",
+   "Hours",
+   "Summers",
+   "Mercies",
+   "Crossings"
+  ]
+ }
+}

@@ -14,8 +14,7 @@ It is the data behind the Randomizer in [The Forge](https://github.com/Bison1881
 | `data/places/towns.json` | 162,000 towns and cities with 1,000 people or more in 246 countries: region, population, position, height, on the sea coast or not | GeoNames; coast from Natural Earth | CC BY 4.0 (credit GeoNames) |
 | `data/places/natural.json` | 3,700 named mountains, ranges, lakes, rivers, deserts, islands, capes, bays and more | Natural Earth | Public domain |
 | `data/places/fictional.json` | Lists for fictional places: terrain, looks, what it is known for, landmarks, trouble, sights and light, sounds, smells, who goes there, tagged by era, setting, climate and size | Written for the Ideabase | CC BY 4.0 |
-
-Coming: story ideas.
+| `data/stories/stories.json` | Story ideas: opening events, goals, deadlines, stakes, opposition, turning points for seven story shapes, twists, themes and title words, tagged by genre and era | Written for the Ideabase | CC BY 4.0 |
 
 ## Names
 
@@ -47,6 +46,10 @@ Things to know:
 `data/places/natural.json` lists `[name, kind, country, latitude, longitude, height or null]`. Each place takes the country whose borders hold its label point (Natural Earth borders), or for seas, bays and straits the country of the nearest town; a long river or a big desert is listed once.
 
 `data/places/fictional.json` is for making places up. Items carry `from` and `to` years and `needs` (a setting: coast, inland, high or low; a climate: tropical, warm, temperate or cold; a size: village, town or city), so a lighthouse only appears on a coast and a call centre never appears before 1990.
+
+## Story ideas
+
+`data/stories/stories.json` is built by `python scripts/build-stories.py` (the lists live in that script). A premise reads "When <incident>, <lead> must <goal> before <clock>, or lose <stake>." Items carry `genres` (keys of `genres`; none means any genre) and `from` and `to` years. Turning points carry `dir` (up or down) so they follow the story shapes (after Kurt Vonnegut: Rags to riches, Man in a hole, Cinderella, Icarus, Oedipus, Tragedy, and a Long climb for open endings). "the lead" in an item is replaced by the lead's name. Nothing uses he or she for the lead.
 
 ## Licence
 
