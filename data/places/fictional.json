@@ -2,7 +2,7 @@
  "meta": {
   "licence": "CC BY 4.0",
   "credit": "Writer's Ideabase (https://github.com/Bison1881/writers-ideabase)",
-  "about": "Lists for building fictional places. An item may carry from and to years (open when missing), needs (all must hold: a setting coast, inland or high; a climate tropical, warm, temperate or cold; a size village, town or city). Items without needs suit anywhere."
+  "about": "Lists for building fictional places. An item may carry from and to years (open when missing), needs (all must hold: a setting coast, inland or high; a climate tropical, warm, temperate or cold; a size village, town or city). Items without needs suit any town or village. Items that need wild are for open country (mountains, lakes, islands) and only they are used there."
  },
  "terrain": [
   {
@@ -780,6 +780,107 @@
    "needs": [
     "city"
    ]
+  },
+  {
+   "text": "A walker went missing there last summer",
+   "from": 1900,
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "Poachers",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "A mining company wants the land",
+   "from": 1850,
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "Storms that come out of nowhere",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "Wildfires every dry summer",
+   "needs": [
+    "wild",
+    "warm"
+   ]
+  },
+  {
+   "text": "Wolves are back",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "A landslide closed the only path",
+   "needs": [
+    "wild",
+    "high"
+   ]
+  },
+  {
+   "text": "The water is rising",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "A body found by a walker",
+   "from": 1900,
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "Ships keep wrecking on the rocks",
+   "needs": [
+    "wild",
+    "coast"
+   ]
+  },
+  {
+   "text": "A plan to dam it",
+   "from": 1900,
+   "needs": [
+    "wild",
+    "inland"
+   ]
+  },
+  {
+   "text": "Loggers are moving in",
+   "from": 1800,
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "An old border quarrel over who owns it",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "A legend that keeps people away",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "Avalanches",
+   "needs": [
+    "wild",
+    "high",
+    "cold"
+   ]
   }
  ],
  "sounds": [
@@ -887,6 +988,85 @@
   {
    "text": "sawing from the timber yard",
    "from": 1800
+  },
+  {
+   "text": "wind in the grass",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "water running over stones",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "ravens calling",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "nothing at all, for hours",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "ice cracking",
+   "needs": [
+    "wild",
+    "cold"
+   ]
+  },
+  {
+   "text": "waves breaking on rock",
+   "needs": [
+    "wild",
+    "coast"
+   ]
+  },
+  {
+   "text": "insects and birds all night",
+   "needs": [
+    "wild",
+    "tropical"
+   ]
+  },
+  {
+   "text": "stones falling somewhere above",
+   "needs": [
+    "wild",
+    "high"
+   ]
+  },
+  {
+   "text": "thunder rolling round the peaks",
+   "needs": [
+    "wild",
+    "high"
+   ]
+  },
+  {
+   "text": "geese going over",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "reeds rattling in the wind",
+   "needs": [
+    "wild",
+    "inland"
+   ]
+  },
+  {
+   "text": "a far-off chainsaw",
+   "from": 1960,
+   "needs": [
+    "wild"
+   ]
   }
  ],
  "smells": [
@@ -988,6 +1168,85 @@
   {
    "text": "the tannery, whatever the wind",
    "to": 1950
+  },
+  {
+   "text": "wet stone",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "pine",
+   "needs": [
+    "wild",
+    "cold"
+   ]
+  },
+  {
+   "text": "pine",
+   "needs": [
+    "wild",
+    "high"
+   ]
+  },
+  {
+   "text": "salt",
+   "needs": [
+    "wild",
+    "coast"
+   ]
+  },
+  {
+   "text": "peat smoke from a cottage far off",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "rain coming",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "warm grass",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "rotting leaves",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "sun on dry rock",
+   "needs": [
+    "wild",
+    "warm"
+   ]
+  },
+  {
+   "text": "mud and reeds",
+   "needs": [
+    "wild",
+    "inland"
+   ]
+  },
+  {
+   "text": "wet earth and flowers",
+   "needs": [
+    "wild",
+    "tropical"
+   ]
+  },
+  {
+   "text": "snow",
+   "needs": [
+    "wild",
+    "cold"
+   ]
   }
  ],
  "visitors": [
@@ -1074,6 +1333,92 @@
   {
    "text": "Artists who like the light",
    "from": 1880
+  },
+  {
+   "text": "Hunters",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "Walkers on a long trail",
+   "from": 1900,
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "Shepherds moving their flocks",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "Smugglers who know the old paths",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "Pilgrims to a holy spring",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "Scientists counting birds",
+   "from": 1900,
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "Nobody, for weeks at a time",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "People who want to disappear",
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "Fishermen",
+   "needs": [
+    "wild",
+    "coast"
+   ]
+  },
+  {
+   "text": "Fishermen",
+   "needs": [
+    "wild",
+    "inland"
+   ]
+  },
+  {
+   "text": "Soldiers on exercise",
+   "from": 1900,
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "Day-trippers in cars",
+   "from": 1950,
+   "needs": [
+    "wild"
+   ]
+  },
+  {
+   "text": "Climbers",
+   "from": 1850,
+   "needs": [
+    "wild",
+    "high"
+   ]
   }
  ]
 }
