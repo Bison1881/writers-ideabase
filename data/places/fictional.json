@@ -2,7 +2,7 @@
  "meta": {
   "licence": "CC BY 4.0",
   "credit": "Writer's Ideabase (https://github.com/Bison1881/writers-ideabase)",
-  "about": "Lists for building fictional places. An item may carry from and to years (open when missing), needs (all must hold: a setting coast, inland or high; a climate tropical, warm, temperate or cold; a size village, town or city). Items without needs suit any town or village. Items that need wild are for open country (mountains, lakes, islands) and only they are used there."
+  "about": "Lists for building fictional places. An item may carry from and to years (open when missing), needs (all must hold: a setting coast, inland, high or low; a climate tropical, warm, temperate or cold; a size village, town or city). Items without needs suit any town or village. Items that need wild are for open country (mountains, lakes, islands) and only they are used there."
  },
  "terrain": [
   {
@@ -978,7 +978,8 @@
   {
    "text": "frogs in the marsh",
    "needs": [
-    "inland"
+    "inland",
+    "low"
    ]
   },
   {
@@ -1058,7 +1059,8 @@
    "text": "reeds rattling in the wind",
    "needs": [
     "wild",
-    "inland"
+    "inland",
+    "low"
    ]
   },
   {
@@ -1159,7 +1161,8 @@
   {
    "text": "river mud",
    "needs": [
-    "inland"
+    "inland",
+    "low"
    ]
   },
   {
@@ -1231,7 +1234,8 @@
    "text": "mud and reeds",
    "needs": [
     "wild",
-    "inland"
+    "inland",
+    "low"
    ]
   },
   {

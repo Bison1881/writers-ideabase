@@ -46,7 +46,7 @@ Things to know:
 
 `data/places/natural.json` lists `[name, kind, country, latitude, longitude, height or null]`. Natural Earth does not give countries, so each place takes the country of the nearest town; a long river or a big desert is listed once.
 
-`data/places/fictional.json` is for making places up. Items carry `from` and `to` years and `needs` (a setting: coast, inland or high; a climate: tropical, warm, temperate or cold; a size: village, town or city), so a lighthouse only appears on a coast and a call centre never appears before 1990.
+`data/places/fictional.json` is for making places up. Items carry `from` and `to` years and `needs` (a setting: coast, inland, high or low; a climate: tropical, warm, temperate or cold; a size: village, town or city), so a lighthouse only appears on a coast and a call centre never appears before 1990.
 
 ## Licence
 
