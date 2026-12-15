@@ -1,0 +1,1079 @@
+{
+ "meta": {
+  "licence": "CC BY 4.0",
+  "credit": "Writer's Ideabase (https://github.com/Bison1881/writers-ideabase)",
+  "about": "Lists for building fictional places. An item may carry from and to years (open when missing), needs (all must hold: a setting coast, inland or high; a climate tropical, warm, temperate or cold; a size village, town or city). Items without needs suit anywhere."
+ },
+ "terrain": [
+  {
+   "text": "on a rocky headland",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "around a sheltered harbour",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "behind a long shingle beach",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "on a muddy estuary where the river meets the sea",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "on cliffs above a small cove",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "on a low island joined to the shore by a causeway",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "behind mangrove swamps",
+   "needs": [
+    "coast",
+    "tropical"
+   ]
+  },
+  {
+   "text": "on a white sand bay",
+   "needs": [
+    "coast",
+    "warm"
+   ]
+  },
+  {
+   "text": "at the head of a deep fjord",
+   "needs": [
+    "coast",
+    "cold"
+   ]
+  },
+  {
+   "text": "on a high mountain pass",
+   "needs": [
+    "high"
+   ]
+  },
+  {
+   "text": "clinging to a steep slope",
+   "needs": [
+    "high"
+   ]
+  },
+  {
+   "text": "on a windswept plateau",
+   "needs": [
+    "high"
+   ]
+  },
+  {
+   "text": "in a narrow alpine valley",
+   "needs": [
+    "high"
+   ]
+  },
+  {
+   "text": "below a glacier",
+   "needs": [
+    "high",
+    "cold"
+   ]
+  },
+  {
+   "text": "among terraced fields on a mountainside",
+   "needs": [
+    "high"
+   ]
+  },
+  {
+   "text": "on flat farmland",
+   "needs": [
+    "inland"
+   ]
+  },
+  {
+   "text": "in rolling hills",
+   "needs": [
+    "inland"
+   ]
+  },
+  {
+   "text": "at the edge of a great forest",
+   "needs": [
+    "inland"
+   ]
+  },
+  {
+   "text": "beside a slow brown river",
+   "needs": [
+    "inland"
+   ]
+  },
+  {
+   "text": "at a crossroads on open plain",
+   "needs": [
+    "inland"
+   ]
+  },
+  {
+   "text": "on the shore of a long lake",
+   "needs": [
+    "inland"
+   ]
+  },
+  {
+   "text": "in dry scrubland",
+   "needs": [
+    "inland",
+    "warm"
+   ]
+  },
+  {
+   "text": "on the edge of a desert",
+   "needs": [
+    "inland",
+    "warm"
+   ]
+  },
+  {
+   "text": "among birch woods and bog",
+   "needs": [
+    "inland",
+    "cold"
+   ]
+  },
+  {
+   "text": "in thick jungle by a river",
+   "needs": [
+    "inland",
+    "tropical"
+   ]
+  },
+  {
+   "text": "on a river island",
+   "needs": [
+    "inland"
+   ]
+  },
+  {
+   "text": "in a wide river valley"
+  },
+  {
+   "text": "in marshland crossed by causeways"
+  },
+  {
+   "text": "at the foot of a lone hill"
+  }
+ ],
+ "looks": [
+  {
+   "text": "Houses of grey stone with slate roofs",
+   "needs": [
+    "temperate"
+   ]
+  },
+  {
+   "text": "Houses of grey stone with slate roofs",
+   "needs": [
+    "cold"
+   ]
+  },
+  {
+   "text": "Whitewashed walls and blue shutters",
+   "needs": [
+    "warm"
+   ]
+  },
+  {
+   "text": "Timber houses on stilts",
+   "needs": [
+    "tropical"
+   ]
+  },
+  {
+   "text": "Red brick terraces and factory chimneys",
+   "from": 1800
+  },
+  {
+   "text": "A grid of wide, dusty streets",
+   "from": 1800,
+   "needs": [
+    "warm"
+   ]
+  },
+  {
+   "text": "Concrete apartment blocks around a small old centre",
+   "from": 1950
+  },
+  {
+   "text": "Glass towers above an old harbour",
+   "from": 1970,
+   "needs": [
+    "city",
+    "coast"
+   ]
+  },
+  {
+   "text": "Glass towers above the old streets",
+   "from": 1970,
+   "needs": [
+    "city"
+   ]
+  },
+  {
+   "text": "A walled old town with one main gate"
+  },
+  {
+   "text": "Mud-brick houses around a central well",
+   "needs": [
+    "warm"
+   ]
+  },
+  {
+   "text": "One main street with a place of worship at each end",
+   "needs": [
+    "village"
+   ]
+  },
+  {
+   "text": "Narrow lanes too tight for carts"
+  },
+  {
+   "text": "Timber-framed houses that lean over the street",
+   "to": 1900
+  },
+  {
+   "text": "Painted wooden houses in bright colours",
+   "needs": [
+    "cold"
+   ]
+  },
+  {
+   "text": "Tin-roofed houses and a single paved road",
+   "from": 1880
+  },
+  {
+   "text": "A ring of farms around a green",
+   "needs": [
+    "village"
+   ]
+  },
+  {
+   "text": "A busy grid of shops, bars and offices",
+   "from": 1880,
+   "needs": [
+    "city"
+   ]
+  },
+  {
+   "text": "Old warehouses along the water, half of them empty",
+   "from": 1850,
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "Low houses hunched against the wind"
+  },
+  {
+   "text": "Fine stone mansions from a richer time, now cut into flats",
+   "from": 1850
+  },
+  {
+   "text": "Tents and shacks that turned into a town"
+  },
+  {
+   "text": "A square with a market hall in the middle"
+  },
+  {
+   "text": "Steep stairs instead of streets",
+   "needs": [
+    "high"
+   ]
+  }
+ ],
+ "known": [
+  {
+   "text": "its horse fair"
+  },
+  {
+   "text": "smuggling"
+  },
+  {
+   "text": "a cheese nobody else can make"
+  },
+  {
+   "text": "a shipyard",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "a silver mine",
+   "needs": [
+    "high"
+   ]
+  },
+  {
+   "text": "a textile mill",
+   "from": 1780,
+   "to": 1990
+  },
+  {
+   "text": "a military base",
+   "from": 1900
+  },
+  {
+   "text": "a prison",
+   "from": 1800
+  },
+  {
+   "text": "a university",
+   "from": 1200,
+   "needs": [
+    "city"
+   ]
+  },
+  {
+   "text": "a hot spring"
+  },
+  {
+   "text": "a shrine that pilgrims walk to"
+  },
+  {
+   "text": "a festival with bonfires"
+  },
+  {
+   "text": "its oysters",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "logging"
+  },
+  {
+   "text": "a brewery"
+  },
+  {
+   "text": "vineyards",
+   "needs": [
+    "warm"
+   ]
+  },
+  {
+   "text": "vineyards",
+   "needs": [
+    "temperate"
+   ]
+  },
+  {
+   "text": "a call centre that employs half the town",
+   "from": 1990
+  },
+  {
+   "text": "a tech company's campus",
+   "from": 2000
+  },
+  {
+   "text": "a car factory",
+   "from": 1920
+  },
+  {
+   "text": "a racetrack",
+   "from": 1900
+  },
+  {
+   "text": "summer tourists",
+   "from": 1880
+  },
+  {
+   "text": "a fish cannery",
+   "from": 1850,
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "a coal pit",
+   "from": 1750,
+   "to": 2000
+  },
+  {
+   "text": "tea plantations",
+   "needs": [
+    "tropical"
+   ]
+  },
+  {
+   "text": "tea plantations",
+   "needs": [
+    "high",
+    "warm"
+   ]
+  },
+  {
+   "text": "a cattle market"
+  },
+  {
+   "text": "a ferry crossing"
+  },
+  {
+   "text": "a famous murder",
+   "from": 1800
+  },
+  {
+   "text": "a boarding school",
+   "from": 1700
+  },
+  {
+   "text": "a hospital for the whole region",
+   "from": 1850,
+   "needs": [
+    "town"
+   ]
+  },
+  {
+   "text": "a hospital for the whole region",
+   "from": 1850,
+   "needs": [
+    "city"
+   ]
+  },
+  {
+   "text": "a pottery"
+  },
+  {
+   "text": "salt pans",
+   "needs": [
+    "coast",
+    "warm"
+   ]
+  },
+  {
+   "text": "whaling",
+   "from": 1700,
+   "to": 1960,
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "its rodeo",
+   "from": 1880,
+   "needs": [
+    "warm"
+   ]
+  },
+  {
+   "text": "a gold rush that ended badly",
+   "from": 1840,
+   "to": 1920
+  },
+  {
+   "text": "a radio station everyone listens to",
+   "from": 1925
+  },
+  {
+   "text": "a ski resort",
+   "from": 1920,
+   "needs": [
+    "high"
+   ]
+  },
+  {
+   "text": "a monastery",
+   "needs": [
+    "high"
+   ]
+  },
+  {
+   "text": "a quarry"
+  },
+  {
+   "text": "a sawmill",
+   "from": 1800
+  },
+  {
+   "text": "an oil field",
+   "from": 1900
+  },
+  {
+   "text": "a power station",
+   "from": 1900
+  }
+ ],
+ "landmarks": [
+  {
+   "text": "an old stone bridge"
+  },
+  {
+   "text": "a ruined abbey"
+  },
+  {
+   "text": "a lighthouse",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "a water tower",
+   "from": 1880
+  },
+  {
+   "text": "a clock tower over the square",
+   "from": 1700
+  },
+  {
+   "text": "a hanging tree"
+  },
+  {
+   "text": "a statue nobody remembers the reason for"
+  },
+  {
+   "text": "a castle on the hill",
+   "to": 1900
+  },
+  {
+   "text": "the ruins of a castle"
+  },
+  {
+   "text": "a crumbling fort"
+  },
+  {
+   "text": "a railway station with no trains",
+   "from": 1960
+  },
+  {
+   "text": "a grand old hotel past its best",
+   "from": 1880
+  },
+  {
+   "text": "a radio mast on the ridge",
+   "from": 1925
+  },
+  {
+   "text": "a dam above the town",
+   "from": 1900,
+   "needs": [
+    "high"
+   ]
+  },
+  {
+   "text": "a market hall"
+  },
+  {
+   "text": "a holy well"
+  },
+  {
+   "text": "a burned-out mill",
+   "from": 1800
+  },
+  {
+   "text": "a cemetery older than the town"
+  },
+  {
+   "text": "a place of worship with a tall tower"
+  },
+  {
+   "text": "a harbour wall that storms keep breaking",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "a standing stone in a field"
+  },
+  {
+   "text": "an empty mansion on the edge of town"
+  },
+  {
+   "text": "a covered bridge",
+   "from": 1800
+  },
+  {
+   "text": "a war memorial with too many names",
+   "from": 1920
+  },
+  {
+   "text": "a cinema closed for years",
+   "from": 1960
+  },
+  {
+   "text": "a shipwreck on the rocks",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "a cave said to go on forever"
+  },
+  {
+   "text": "a fire lookout tower",
+   "from": 1910,
+   "needs": [
+    "inland"
+   ]
+  },
+  {
+   "text": "a pier with a dance hall",
+   "from": 1880,
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "a gallows hill",
+   "to": 1870
+  },
+  {
+   "text": "a waterfall",
+   "needs": [
+    "high"
+   ]
+  },
+  {
+   "text": "a bus shelter covered in names",
+   "from": 1950
+  }
+ ],
+ "trouble": [
+  {
+   "text": "Floods every spring"
+  },
+  {
+   "text": "A feud between two families"
+  },
+  {
+   "text": "The mine is closing",
+   "from": 1850
+  },
+  {
+   "text": "A new railway will bring strangers",
+   "from": 1830,
+   "to": 1920
+  },
+  {
+   "text": "A new road will take the passing trade away",
+   "from": 1950
+  },
+  {
+   "text": "A sickness nobody can name"
+  },
+  {
+   "text": "Drought, the third year running"
+  },
+  {
+   "text": "A smuggling ring the law looks away from"
+  },
+  {
+   "text": "The young leave and do not come back"
+  },
+  {
+   "text": "A factory is poisoning the river",
+   "from": 1850
+  },
+  {
+   "text": "A disappearance years ago that nobody solved"
+  },
+  {
+   "text": "Outsiders are buying up the land"
+  },
+  {
+   "text": "A harsh new landlord"
+  },
+  {
+   "text": "Bad blood with the soldiers stationed there"
+  },
+  {
+   "text": "The harbour is silting up",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "Wolves are taking the livestock",
+   "to": 1900
+  },
+  {
+   "text": "The bank has failed",
+   "from": 1800
+  },
+  {
+   "text": "Drugs have come to town",
+   "from": 1960
+  },
+  {
+   "text": "The big employer is about to sell up",
+   "from": 1900
+  },
+  {
+   "text": "An election split the town in two",
+   "from": 1850
+  },
+  {
+   "text": "A planned dam would drown the valley",
+   "from": 1900
+  },
+  {
+   "text": "A tourist boom is pricing out the locals",
+   "from": 1960
+  },
+  {
+   "text": "A preacher who is gaining too much power"
+  },
+  {
+   "text": "A body was found in the woods"
+  },
+  {
+   "text": "The well is going bad"
+  },
+  {
+   "text": "Fishing quotas are killing the fleet",
+   "from": 1970,
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "A storm took half the boats last winter",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "Rumours of a war coming"
+  },
+  {
+   "text": "A tax the town cannot pay"
+  },
+  {
+   "text": "The landslide that blocked the only road",
+   "needs": [
+    "high"
+   ]
+  },
+  {
+   "text": "A gang runs the docks",
+   "from": 1850,
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "A gang runs the docks",
+   "from": 1850,
+   "needs": [
+    "city"
+   ]
+  }
+ ],
+ "sounds": [
+  {
+   "text": "gulls and rigging slapping against masts",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "bells on the hour"
+  },
+  {
+   "text": "the mill hooter at shift change",
+   "from": 1800,
+   "to": 1990
+  },
+  {
+   "text": "wind that never stops",
+   "needs": [
+    "high"
+   ]
+  },
+  {
+   "text": "wind that never stops",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "traffic and sirens",
+   "from": 1920,
+   "needs": [
+    "city"
+   ]
+  },
+  {
+   "text": "cicadas all afternoon",
+   "needs": [
+    "warm"
+   ]
+  },
+  {
+   "text": "cicadas all afternoon",
+   "needs": [
+    "tropical"
+   ]
+  },
+  {
+   "text": "cow bells on the slopes",
+   "needs": [
+    "high"
+   ]
+  },
+  {
+   "text": "trains at night",
+   "from": 1840
+  },
+  {
+   "text": "market traders shouting"
+  },
+  {
+   "text": "dogs barking across the valley"
+  },
+  {
+   "text": "rain drumming on tin roofs",
+   "from": 1850,
+   "needs": [
+    "tropical"
+   ]
+  },
+  {
+   "text": "snow muffling everything",
+   "needs": [
+    "cold"
+   ]
+  },
+  {
+   "text": "the sea dragging at the shingle",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "hammering from the forge"
+  },
+  {
+   "text": "a radio playing in every shop",
+   "from": 1930
+  },
+  {
+   "text": "lorries changing gear on the hill",
+   "from": 1930
+  },
+  {
+   "text": "frogs in the marsh",
+   "needs": [
+    "inland"
+   ]
+  },
+  {
+   "text": "children in the school yard",
+   "from": 1870
+  },
+  {
+   "text": "sawing from the timber yard",
+   "from": 1800
+  }
+ ],
+ "smells": [
+  {
+   "text": "salt and fish",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "woodsmoke"
+  },
+  {
+   "text": "coal smoke",
+   "from": 1750,
+   "to": 1960
+  },
+  {
+   "text": "diesel",
+   "from": 1920
+  },
+  {
+   "text": "pine resin",
+   "needs": [
+    "cold"
+   ]
+  },
+  {
+   "text": "pine resin",
+   "needs": [
+    "high"
+   ]
+  },
+  {
+   "text": "baking bread"
+  },
+  {
+   "text": "dung and hay"
+  },
+  {
+   "text": "hot dust",
+   "needs": [
+    "warm"
+   ]
+  },
+  {
+   "text": "rotting seaweed",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "malt from the brewery"
+  },
+  {
+   "text": "wet earth and green rot",
+   "needs": [
+    "tropical"
+   ]
+  },
+  {
+   "text": "exhaust and fried food",
+   "from": 1950,
+   "needs": [
+    "city"
+   ]
+  },
+  {
+   "text": "coffee",
+   "from": 1700
+  },
+  {
+   "text": "tar and rope",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "sheep",
+   "needs": [
+    "high"
+   ]
+  },
+  {
+   "text": "burning stubble",
+   "needs": [
+    "inland"
+   ]
+  },
+  {
+   "text": "river mud",
+   "needs": [
+    "inland"
+   ]
+  },
+  {
+   "text": "incense from the temple"
+  },
+  {
+   "text": "the tannery, whatever the wind",
+   "to": 1950
+  }
+ ],
+ "visitors": [
+  {
+   "text": "Traders on market day"
+  },
+  {
+   "text": "Pilgrims"
+  },
+  {
+   "text": "Smugglers"
+  },
+  {
+   "text": "Soldiers on leave"
+  },
+  {
+   "text": "Tourists in summer",
+   "from": 1880
+  },
+  {
+   "text": "Students",
+   "from": 1200,
+   "needs": [
+    "city"
+   ]
+  },
+  {
+   "text": "Lorry drivers passing through",
+   "from": 1930
+  },
+  {
+   "text": "Seasonal farm workers",
+   "needs": [
+    "inland"
+   ]
+  },
+  {
+   "text": "Fishermen from up the coast",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "Climbers and walkers",
+   "from": 1850,
+   "needs": [
+    "high"
+   ]
+  },
+  {
+   "text": "People running from something"
+  },
+  {
+   "text": "Buyers from the city"
+  },
+  {
+   "text": "Nobody, if they can help it"
+  },
+  {
+   "text": "Drovers with cattle",
+   "to": 1950
+  },
+  {
+   "text": "Commuters who only sleep there",
+   "from": 1900
+  },
+  {
+   "text": "Sailors between ships",
+   "needs": [
+    "coast"
+   ]
+  },
+  {
+   "text": "Gamblers",
+   "from": 1800
+  },
+  {
+   "text": "Families visiting the prison",
+   "from": 1800
+  },
+  {
+   "text": "Hunters in the autumn"
+  },
+  {
+   "text": "Artists who like the light",
+   "from": 1880
+  }
+ ]
+}
