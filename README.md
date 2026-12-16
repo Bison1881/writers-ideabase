@@ -2,7 +2,27 @@
 
 Free, open data for writers: names from around the world and across the centuries, places, and story ideas. Plain files anyone can use, in any app or by hand.
 
-It is the data behind the Randomizer in [The Forge](https://github.com/Bison1881/the-forge), but it belongs to no app.
+It began as the data behind the Randomizer in The Forge, a writing app, but it belongs to no app.
+
+## Use it
+
+Download the repository, or read a file straight from GitHub (`https://raw.githubusercontent.com/Bison1881/writers-ideabase/master/data/...`). Everything is JSON, so any language can read it. A woman's name from Ireland, born in the 1950s, in Python:
+
+```python
+import json, random
+
+data = json.load(open('data/names/names.json', encoding='utf-8'))
+ireland = data['countries']['IE']
+first = random.choice(ireland['given']['1950']['f'])[0]
+family = random.choice(ireland['family']['1950'])[0]
+print(first, family)
+```
+
+Each file's `meta` says where it came from, when it was built and how it is laid out.
+
+**Credit.** If you use the character, place or story lists, credit them, for example: *Lists from Writer's Ideabase (https://github.com/Bison1881/writers-ideabase), CC BY 4.0.* If you use the towns, also credit *GeoNames (geonames.org), CC BY 4.0.* The names and natural places need no credit.
+
+**Corrections and ideas.** Spotted a wrong name, a misplaced town or a job in the wrong century? Open an issue.
 
 ## What is here
 
@@ -25,7 +45,7 @@ It is the data behind the Randomizer in [The Forge](https://github.com/Bison1881
 
 Each list is `[name, number of people]`, most common first. An era key is the first year of a 50-year span: `"1850"` means born 1850 to 1899. `data/names/countries.json` gives each code its English name and continents.
 
-How it is made: people in Wikidata are counted by the country of their birthplace (today's borders), the 50-year span of their birth, and their first or family name. Rebuild it with `node scripts/build-names.mjs` (Node 22 or later, about a minute).
+How it is made: people in Wikidata are counted by the country of their birthplace (today's borders), the 50-year span of their birth, and their first or family name. Rebuild it with `node scripts/build-names.mjs` (Node 22 or later, about a minute; it asks the public QLever service).
 
 Things to know:
 
@@ -53,4 +73,4 @@ Things to know:
 
 ## Licence
 
-The names come from Wikidata, which is public domain (CC0), and so is this copy of them. Everything written for the Ideabase is CC BY 4.0: use it freely, also commercially, and credit "Writer's Ideabase". See LICENSE.md.
+The names come from Wikidata, which is public domain (CC0), and so is this copy of them. Everything written for the Ideabase is CC BY 4.0: use it freely, also commercially, and credit "Writer's Ideabase". The towns are CC BY 4.0 from GeoNames, and the natural places are public domain from Natural Earth. The build scripts are under the MIT licence. See LICENSE.md.
